@@ -1,0 +1,27 @@
+<!-- 메인롤링 3 - 이미지/링크 교체영역 -->
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261123_December Cica Repair Cream_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261030_Eclat du teint_November Promotion_Rolling Banner_Firming Set.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261123_December_Double First Essence_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261030_Eclat du teint_November Promotion_Rolling Banner_Ocean Waterful Cream.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261123_December Hydra Intensive Serum_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261123_December Toning Solution & Green Peeling_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261030_Eclat du teint_November Promotion_Rolling Banner_Timeless Eye Cream.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261123_December_La Mousse Foaming Cleanser + Cleansing Device_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/@260826_September Promotion_Age Interrupter Cream_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/MODEL.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/260324_massage_oil_2types.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/260324_massage_cream_2types.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/260324_body_brightener.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/260930_B5 Oil-to-Foam Cleanser_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/260930_7 Types of Ampoules_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/260930_Plant Soothing Serum Gel_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/260930_Hydrolock Sun Lotion_Rolling Banner.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261030_Biobotte_November Promotion_Rolling Banner_Milky Essence.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/list.html?cate_no=62"><img src="/web/upload/category/editor/2026/261030_Biobotte_November Promotion_Rolling Banner_Moisture Cream.jpg"></a></div>
+<div class="swiper-slide"><a href="https://biobottepro.com/"><img src="/web/upload/category/editor/2026/251230_biobotte_open.jpg"></a></div>
+<div class="swiper-slide"><a href="https://ephebia.com/product/10%EA%B0%9C%EC%9D%B4%EC%83%81%EA%B5%90%EC%B0%A8%EA%B0%80%EB%8A%A5-%EB%A7%88%EC%8A%A4%ED%81%AC-%ED%8C%A9-3%EC%A2%85/573/category/101/display/1/"><img src="/web/upload/category/editor/2026/260306_biobotte_mask-pack.jpg"></a></div>
+<!--
+<div class="swiper-slide"><a href="#"><img src="/web/upload/category/editor/2025/05/09/d23f26f0323d2f98d19c9bd692d5624c.jpg"></a></div>
+<div class="swiper-slide"><a href="#"><img src="/web/upload/category/editor/2025/02/13/585bdf2476b7e338c027a22c2be696cd.jpg"></a></div>
+<div class="swiper-slide"><a href="https://pf.kakao.com/_hnkCxj?fbclid=PAZXh0bgNhZW0CMTEAAabb5MnqpRqifyote4_TgU5hwEYdW7JwAVVR0TjpCAoma9yfNPJxhuYv4p0_aem_qzdqp1C9btoqEpMw59-e2ghttps://pf.kakao.com/_hnkCxj?fbclid=PAZXh0bgNhZW0CMTEAAabb5MnqpRqifyote4_TgU5hwEYdW7JwAVVR0TjpCAoma9yfNPJxhuYv4p0_aem_qzdqp1C9btoqEpMw59-e2g/"><img src="/web/upload/category/editor/2025/05/12/8e5c79e4289b5c86ed8015d710d6e3ce.jpg"></a></div>
+-->
