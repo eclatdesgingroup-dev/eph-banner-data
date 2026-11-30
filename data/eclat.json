@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-11-30T18:06:16+09:00",
+  "publishedAt": "2026-12-01T00:32:48+09:00",
   "mall": "eclat",
   "version": 1,
   "rolling": [
@@ -202,16 +202,6 @@
       "newWindow": false,
       "start": "",
       "end": ""
-    },
-    {
-      "id": "b26113016390469320",
-      "title": "260306_biobotte_mask-pack",
-      "pc": "https://ephebia.com/web/upload/category/editor/2026/260306_biobotte_mask-pack.jpg",
-      "mo": "",
-      "link": "https://ephebia.com/product/list.html?cate_no=62",
-      "newWindow": false,
-      "start": "",
-      "end": "2026-11-30T23:59:00+09:00"
     }
   ],
   "popup": []
