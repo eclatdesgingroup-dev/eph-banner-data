@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-01T11:27:37+09:00",
+  "publishedAt": "2026-12-01T18:47:20+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -248,5 +248,26 @@
       "device": "all"
     }
   ],
-  "popup": []
+  "popup": [
+    {
+      "id": "b261201184632898",
+      "title": "바이오보떼-11월-프로모션-팝업",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261201/9ea984803ec18916b0aecb0f75737f34.jpg",
+      "mo": "",
+      "link": "",
+      "newWindow": false,
+      "start": "",
+      "end": "2026-12-31T23:59:00+09:00",
+      "text": "",
+      "device": "all",
+      "pages": "main",
+      "slides": [
+        {
+          "img": "https://ephebia.com/web/upload/NNEditor/20261201/9ea984803ec18916b0aecb0f75737f34.jpg",
+          "link": "",
+          "newWindow": false
+        }
+      ]
+    }
+  ]
 }
