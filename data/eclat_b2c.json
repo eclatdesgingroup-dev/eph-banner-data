@@ -1,10 +1,16 @@
 {
-  "publishedAt": "2026-12-01T18:25:11+09:00",
+  "publishedAt": "2026-12-01T19:32:50+09:00",
   "mall": "eclat_b2c",
   "version": 2,
   "ratio": {
     "pc": "1500 / 600",
     "mo": "750 / 750"
+  },
+  "popupStyle": {
+    "w": 500,
+    "pos": "left",
+    "moW": 420,
+    "updatedAt": ""
   },
   "rolling": [
     {
