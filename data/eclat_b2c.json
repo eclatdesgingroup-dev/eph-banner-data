@@ -1,0 +1,84 @@
+{
+  "publishedAt": "2026-12-01T18:25:11+09:00",
+  "mall": "eclat_b2c",
+  "version": 2,
+  "ratio": {
+    "pc": "1500 / 600",
+    "mo": "750 / 750"
+  },
+  "rolling": [
+    {
+      "id": "b2612011822501400",
+      "title": "3종 홈키트",
+      "pc": "https://ecimg.cafe24img.com/pg2348b44903747020/eclatduteintb2c/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/1930b0ed80ad06439696044cf68a6d16.jpg",
+      "mo": "",
+      "link": "/product/하이드로-케어-크림-40ml/52/category/59/display/1/",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "<div class=\"left-7\">\n  <i class=\"text s-5 w-6 white\">속부터 차오르고, 겉은 부드럽게 잠금.</i>\n  <i class=\"text s-9 w-9 white e-waveY\">촉촉광을 채우는 물막라인</i>\n  <i class=\"text s-2 white\">워터드롭의 맑은 수분감과<br>\n하이드로 케어 크림의 보호막 레이어링으로<br>\n빛나는 물광 피부를 완성하세요.</i>\n  <i class=\"button s-10 purple wide round-full\">자세히 보기</i>\n</div>",
+      "device": "pc"
+    },
+    {
+      "id": "b2612011822509241",
+      "title": "전국 전문 에스테틱과 피부 전문가들이 선택한 민감피부 ",
+      "pc": "https://ecimg.cafe24img.com/pg2348b44903747020/eclatduteintb2c/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/61bb8d18966e55c2187a0d769283dc4a.jpg",
+      "mo": "",
+      "link": "",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "<div class=\"left-7\">\n  <i class=\"text s-5 w-6 purple\">전국 전문 에스테틱과 피부 전문가들이 선택한 민감피부 맞춤 케어 브랜드</i>\n  <i class=\"text s-9 w-9 black e-waveY\">민감피부를 연구하는 <br>더모 코스메틱 브랜드\n에끌라뒤땅</i>\n  <i class=\"text s-2 darkgray\">피부 장벽·수분·결의 균형을 기반으로 한 저자극 포뮬러.<br>\n눈에 보이는 변화보다 피부의 편안함을 우선합니다.</i>\n  <i class=\"button s-10 purple wide round-full\">자세히 보기</i>\n</div>",
+      "device": "pc"
+    },
+    {
+      "id": "b2612011822503772",
+      "title": "지금 가입하면 +3,000P 혜택 회원가입부터 등급별 ",
+      "pc": "https://ecimg.cafe24img.com/pg2348b44903747020/eclatduteintb2c/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/e275bec3617cac4731843e75c0c1be53.jpg",
+      "mo": "",
+      "link": "/article/공지사항/1/5/",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "<div class=\"left-7\">\n  <i class=\"text s-5 w-6 black\">지금 가입하면 +3,000P 혜택</i>\n  <i class=\"text s-9 w-9 black e-waveY\">회원가입부터 등급별 혜택까지</i>\n  <i class=\"text s-2 darkgray\">포토리뷰 +3,000P · 텍스트 리뷰 +1,000P 적립까지! <br>에끌라뒤땅의 멤버가 되어 다양한 혜택을 누려보세요.</i>\n  <i class=\"button s-10 silver wide round-full\"><font color=\"#000000\">자세히 보기</font></i>\n</div>",
+      "device": "pc"
+    },
+    {
+      "id": "b2612011822508973",
+      "title": "겉은 가볍게, 속은 깊게 물막 수분 라인 수분 보호막으",
+      "pc": "https://ecimg.cafe24img.com/pg2348b44903747020/eclatduteintb2c/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/e8cdccf0ff0afb348f3c35557d91fca4.png",
+      "mo": "",
+      "link": "/product/하이드로-케어-크림-40ml/52/category/59/display/1/",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "<div class=\"left-10\">\n    <i class=\"text s-3 w-7 white\">겉은 가볍게, 속은 깊게</i>\n    <i class=\"text s-7 w-8 white e-waveY\">물막 수분 라인</i>\n    <i class=\"text s-2 w-6 white\">수분 보호막으로 <br>윤기 있는 피부 완성</i>\n    <i class=\"button s-5 w-7 purple round-full\"\">더 알아보기</i>\n</div>",
+      "device": "mo"
+    },
+    {
+      "id": "b2612011822505024",
+      "title": "메인-슬라이드-배너-2",
+      "pc": "https://ecimg.cafe24img.com/pg2348b44903747020/eclatduteintb2c/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/b2713229ce6be6b62a24ef835fede401.png",
+      "mo": "",
+      "link": "",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "<div class=\"left-10\">\n    <i class=\"text s-3 w-7 black\">전문가가 선택한 민감피부 케어</i>\n    <i class=\"text s-7 w-8 black e-waveY\">민감피부를 연구하는<br>\n더마코스메틱</i>\n    <i class=\"text s-2 w-6 black\">눈에 보이는 변화보다 <br>피부의 편안함을 우선합니다.</i></div>",
+      "device": "mo"
+    },
+    {
+      "id": "b2612011822508545",
+      "title": "메인-슬라이드-배너-3",
+      "pc": "https://ecimg.cafe24img.com/pg2348b44903747020/eclatduteintb2c/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/e5b06511ebd4ce84aed71ef1299e7151.png",
+      "mo": "",
+      "link": "/article/공지사항/1/5/",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "<div class=\"left-10\">\n    <i class=\"text s-3 w-7 black\">지금 가입하면 <br>+3,000P 혜택</i>\n    <i class=\"text s-7 w-8 black e-waveY\">회원가입부터 <br>등급별 혜택까지!</i>\n    <i class=\"text s-2 w-6 darkgray\">에끌라뒤땅의 멤버가 되어 <br>다양한 혜택을 누려보세요.</i>\n    <i class=\"button s-5 w-7 silver round-full\"\"><font color=\"#000000\">자세히 보기</font></i>\n</div>",
+      "device": "mo"
+    }
+  ],
+  "popup": []
+}
