@@ -1,10 +1,16 @@
 {
-  "publishedAt": "2026-12-01T18:32:49+09:00",
+  "publishedAt": "2026-12-01T19:32:52+09:00",
   "mall": "biobotte_b2c",
   "version": 2,
   "ratio": {
     "pc": "1920 / 600",
     "mo": "750 / 800"
+  },
+  "popupStyle": {
+    "w": 500,
+    "pos": "left",
+    "moW": 420,
+    "updatedAt": ""
   },
   "rolling": [
     {
