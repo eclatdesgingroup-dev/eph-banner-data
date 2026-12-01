@@ -1,0 +1,36 @@
+{
+  "publishedAt": "2026-12-01T17:32:48+09:00",
+  "mall": "biobotte_b2c",
+  "version": 2,
+  "ratio": {
+    "pc": null,
+    "mo": null
+  },
+  "rolling": [
+    {
+      "id": "b2612011732178460",
+      "title": "PC 배너 1",
+      "pc": "https://ecimg.cafe24img.com/pg2373b81814076035/biobotteb2c/web/upload/NNEditor/20260120/c0b234fc6e95d8b771229ba1a135957e.jpg",
+      "mo": "",
+      "link": "",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "",
+      "device": "pc"
+    },
+    {
+      "id": "b2612011732173781",
+      "title": "모바일 배너 1",
+      "pc": "https://ecimg.cafe24img.com/pg2373b81814076035/biobotteb2c/web/upload/NNEditor/20260120/9a137dfc26ca5deed83e863e92491a88.jpg",
+      "mo": "",
+      "link": "",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "",
+      "device": "mo"
+    }
+  ],
+  "popup": []
+}
