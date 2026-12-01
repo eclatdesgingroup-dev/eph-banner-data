@@ -1,7 +1,11 @@
 {
-  "publishedAt": "2026-12-01T00:32:48+09:00",
+  "publishedAt": "2026-12-01T10:32:51+09:00",
   "mall": "eclat",
-  "version": 1,
+  "version": 2,
+  "ratio": {
+    "pc": "2000 / 920",
+    "mo": null
+  },
   "rolling": [
     {
       "id": "b2611301639048180",
@@ -11,7 +15,9 @@
       "link": "https://ephebia.com/product/detail.html?product_no=672",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b2611301639046771",
@@ -21,7 +27,9 @@
       "link": "https://ephebia.com/product/detail.html?product_no=471",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b2611301639046522",
@@ -31,7 +39,9 @@
       "link": "https://ephebia.com/product/detail.html?product_no=364",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b2611301639042363",
@@ -41,7 +51,9 @@
       "link": "https://ephebia.com/product/detail.html?product_no=377",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b2611301639040074",
@@ -51,7 +63,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b2611301639043525",
@@ -61,7 +75,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b2611301639048846",
@@ -71,7 +87,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b2611301639044617",
@@ -81,7 +99,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b2611301639047468",
@@ -91,7 +111,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b2611301639043369",
@@ -101,7 +123,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390496010",
@@ -111,7 +135,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390452911",
@@ -121,7 +147,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390450212",
@@ -131,7 +159,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390434913",
@@ -141,7 +171,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390448214",
@@ -151,7 +183,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390474715",
@@ -161,7 +195,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390475916",
@@ -171,7 +207,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390481517",
@@ -181,7 +219,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390499918",
@@ -191,7 +231,9 @@
       "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     },
     {
       "id": "b26113016390437319",
@@ -201,7 +243,9 @@
       "link": "https://biobottepro.com/",
       "newWindow": false,
       "start": "",
-      "end": ""
+      "end": "",
+      "text": "",
+      "device": "all"
     }
   ],
   "popup": []
