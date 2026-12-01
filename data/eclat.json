@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-01T10:32:51+09:00",
+  "publishedAt": "2026-12-01T11:27:37+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -32,11 +32,11 @@
       "device": "all"
     },
     {
-      "id": "b2611301639046522",
-      "title": "261123_December_Double First Essence_Rolling Banner",
-      "pc": "https://ephebia.com/web/upload/category/editor/2026/261123_December_Double%20First%20Essence_Rolling%20Banner.jpg",
+      "id": "b2611301639042363",
+      "title": "261030_Eclat du teint_November Promotion_Rolling Banner_Ocean Waterful Cream",
+      "pc": "https://ephebia.com/web/upload/category/editor/2026/261030_Eclat%20du%20teint_November%20Promotion_Rolling%20Banner_Ocean%20Waterful%20Cream.jpg",
       "mo": "",
-      "link": "https://ephebia.com/product/detail.html?product_no=364",
+      "link": "https://ephebia.com/product/detail.html?product_no=377",
       "newWindow": false,
       "start": "",
       "end": "",
@@ -44,11 +44,11 @@
       "device": "all"
     },
     {
-      "id": "b2611301639042363",
-      "title": "261030_Eclat du teint_November Promotion_Rolling Banner_Ocean Waterful Cream",
-      "pc": "https://ephebia.com/web/upload/category/editor/2026/261030_Eclat%20du%20teint_November%20Promotion_Rolling%20Banner_Ocean%20Waterful%20Cream.jpg",
+      "id": "b2611301639046522",
+      "title": "261123_December_Double First Essence_Rolling Banner",
+      "pc": "https://ephebia.com/web/upload/category/editor/2026/261123_December_Double%20First%20Essence_Rolling%20Banner.jpg",
       "mo": "",
-      "link": "https://ephebia.com/product/detail.html?product_no=377",
+      "link": "https://ephebia.com/product/detail.html?product_no=364",
       "newWindow": false,
       "start": "",
       "end": "",
