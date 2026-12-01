@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-01T15:18:06+09:00",
+  "publishedAt": "2026-12-01T16:10:45+09:00",
   "mall": "biobotte",
   "version": 2,
   "ratio": {
@@ -164,26 +164,5 @@
       "device": "mo"
     }
   ],
-  "popup": [
-    {
-      "id": "b261201151757852",
-      "title": "바이오보떼-11월-프로모션-팝업",
-      "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261201/36804db9fcf88b8578932318c6b53efe.jpg",
-      "mo": "",
-      "link": "",
-      "newWindow": false,
-      "start": "",
-      "end": "2026-12-31T23:59:00+09:00",
-      "text": "",
-      "device": "all",
-      "pages": "main",
-      "slides": [
-        {
-          "img": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261201/36804db9fcf88b8578932318c6b53efe.jpg",
-          "link": "",
-          "newWindow": false
-        }
-      ]
-    }
-  ]
+  "popup": []
 }
