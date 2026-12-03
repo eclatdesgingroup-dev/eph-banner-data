@@ -1,0 +1,39 @@
+   <!-- 이벤트 롤링- 이미지/링크 교체영역 --> 
+
+
+ <!-- ------------------------------------------------------------- --> 
+
+          <li class="swiper-slide">
+              
+                  <a href="#"><img src="/web/upload/category/editor/2025/05/09/4a4bd06f72ef4b8697c83e62dcef6f02.jpg" alt="" /></a>
+              
+              <h2>회원가입 20% 할인 쿠폰</h2>
+              <p>Sign-Up 20% Discount Coupon</p>
+              
+         </li>
+
+ <!-- ------------------------------------------------------------- --> 
+
+          <li class="swiper-slide">
+              
+                  <a href=""><img src="/web/upload/category/editor/2025/02/13/e2288155da7aaaadf0502cd7e0f3a854.jpg" alt="" /></a>
+              
+              <h2>생일 기념 이벤트</h2>
+              <p>Happy Birthday Event</p>
+              
+         </li>
+
+
+ <!-- ------------------------------------------------------------- --> 
+ 
+          <li class="swiper-slide">
+              
+                  <a href="#"><img src="/web/upload/category/editor/2025/05/12/cbacf8c3538b66b1d588205cd9caa4dc.jpg" alt="" /></a>
+              
+              <h2>에페비아의 새로운 시작</h2>
+              <p>New Beginning</p>
+              
+         </li>
+
+
+ <!-- ------------------------------------------------------------- --> 
