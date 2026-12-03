@@ -1,0 +1,53 @@
+
+ /**
+ *  브랜드롤링
+ */
+
+jQuery(document).ready(function () {
+		var swiperQUICK = new Swiper('.swiperQUICK', {
+            
+		slidesPerView: '3.4',
+		spaceBetween: 10,
+		observer: true,
+		observeParents: true,
+		speed: 300,
+		watchOverflow: 'true', // 스와이프가 한개일때 버튼 라인 비활성
+        
+        breakpoints: {
+          768: {
+            slidesPerView: 4.3,
+            spaceBetween: 20,
+          },
+          1024: {
+            slidesPerView: 6,
+            spaceBetween: 20,
+          },
+          1480: {
+            slidesPerView: 7,
+            spaceBetween: 20,
+          },
+   	   },    
+
+		navigation: {
+			nextEl: '.swiper-button-next',
+			prevEl: '.swiper-button-prev',
+		},
+		autoplay: {
+			delay: 5000,
+			disableOnInteraction: false,
+		},
+        
+	});
+        
+	   $(".swiperQUICK .swiper-wrapper").mouseenter(function(){
+ 	     swiperQUICK.autoplay.stop();
+ 	  });
+
+	  $(".swiperQUICK .swiper-wrapper").mouseleave(function(){
+ 	    swiperQUICK.autoplay.start();
+	  });
+ 
+});    
+    
+    
+     
