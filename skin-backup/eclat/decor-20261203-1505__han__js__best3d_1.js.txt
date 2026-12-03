@@ -1,0 +1,159 @@
+ /**
+ * 상품 롤링 1
+ */
+jQuery(document).ready(function () {
+      var swiperREC1 = new Swiper('.swiperREC1', {
+		
+	  slidesPerView: "2.5",
+      spaceBetween: 10,
+      speed : 300,
+          
+          
+        breakpoints: {
+          768: {
+            slidesPerView: 3.5,
+            spaceBetween: 10,
+          },
+          1024: {
+            slidesPerView: 4,
+            spaceBetween: 10,
+          },
+          1480: {
+            slidesPerView: 5,
+            spaceBetween: 10,
+          },
+   	   },  
+          
+	  autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+	  scrollbar: {
+          el: ".swiper-scrollbar",
+          hide: false,
+      },
+    });
+    
+  $(".swiperREC1 .swiper-wrapper").mouseenter(function(){
+    swiperREC1.autoplay.stop();
+  });
+
+  $(".swiperREC1 .swiper-wrapper").mouseleave(function(){
+    swiperREC1.autoplay.start();
+  });
+
+});
+
+ 
+
+ /**
+ * 상품 롤링 2
+ */
+jQuery(document).ready(function () {
+      var swiperREC2 = new Swiper('.swiperREC2', {
+		
+	  slidesPerView: "2.5",
+      spaceBetween: 10,
+      speed : 300,
+          
+          
+        breakpoints: {
+          768: {
+            slidesPerView: 3.5,
+            spaceBetween: 10,
+          },
+          1024: {
+            slidesPerView: 4,
+            spaceBetween: 10,
+          },
+          1480: {
+            slidesPerView: 5,
+            spaceBetween: 10,
+          },
+   	   },  
+          
+	  autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+	  scrollbar: {
+          el: ".swiper-scrollbar",
+          hide: false,
+      },
+    });
+    
+    
+  $(".swiperREC2 .swiper-wrapper").mouseenter(function(){
+    swiperREC2.autoplay.stop();
+  });
+
+  $(".swiperREC2 .swiper-wrapper").mouseleave(function(){
+    swiperREC2.autoplay.start();
+  });
+
+});
+
+
+
+ /**
+ * 상품 롤링 3
+ */
+jQuery(document).ready(function () {
+      var swiperREC3 = new Swiper('.swiperREC3', {
+		
+	  slidesPerView: "2.5",
+      spaceBetween: 10,
+      speed : 300,
+          
+          
+        breakpoints: {
+          768: {
+            slidesPerView: 3.5,
+            spaceBetween: 10,
+          },
+          1024: {
+            slidesPerView: 4,
+            spaceBetween: 10,
+          },
+          1480: {
+            slidesPerView: 5,
+            spaceBetween: 10,
+          },
+   	   },   
+          
+	  autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+	  scrollbar: {
+          el: ".swiper-scrollbar",
+          hide: false,
+      },
+    });
+    
+    
+  $(".swiperREC3 .swiper-wrapper").mouseenter(function(){
+    swiperREC3.autoplay.stop();
+  });
+
+  $(".swiperREC3 .swiper-wrapper").mouseleave(function(){
+    swiperREC3.autoplay.start();
+  });
+
+});
+
+
+
+ 
