@@ -1,0 +1,31 @@
+<!--@css(/han/css/topbanner.css)-->
+<!--@js(/han/js/topbanner.js)-->
+
+
+<!-- 탑베너 -->
+<div class="MainSec1">
+
+<div class="main_top_banner hangrd_1" data-ez-display="visible">
+	<div class="top_banner_box_inner swiperTOPBA">
+		<div class="top_banner_text swiper-wrapper"><!-- 최상단 배너 수정하는곳 -->
+            
+<!-- -------------------------------------------------------------------------------------------------------- -->       
+            
+            
+      <!-- 탑배너 교체영역 -->
+      <!--@import(/han/html/topbannerimg.html)-->
+
+            
+<!-- -------------------------------------------------------------------------------------------------------- -->  
+            
+		</div><!-- //top_banner_text -->
+
+		<div class="top_banner_close" data-ez-role="close">
+			<input type="checkbox" name="chkbox" id="top_banner_box_cloase" value="1" data-ez-role="disable-term"><label for="top_banner_box_cloase" data-ez-role="disable-text">오늘 하루 보지 않기</label>
+			<i class="fa fa-times fa-1x icon  " aria-hidden="true"></i> 
+		</div><!-- //top_banner_close -->
+	</div><!-- //top_banner_box_inner -->
+</div>
+
+
+</div>
