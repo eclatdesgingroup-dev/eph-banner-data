@@ -1,0 +1,37 @@
+jQuery(document).ready(function () {
+    var swiperLINE1 = new Swiper('.swiperLINE1', {
+		
+	slidesPerView: "1",
+	centeredSlides: true,
+	loop: true,
+	spaceBetween: 0,
+	speed : 300,
+        
+	autoplay: {
+          delay: 3500,
+          disableOnInteraction: false,
+	},
+	navigation: {
+   		 nextEl: '.swiper-button-next',
+  		 prevEl: '.swiper-button-prev',
+	},
+	pagination: {
+          el: ".swiper-pagination",
+		  clickable: true,
+	 
+    },
+ 
+    });
+    
+  $(".swiperLINE1 .swiper-wrapper").mouseenter(function(){
+    swiperLINE1.autoplay.stop();
+  });
+
+  $(".swiperLINE1 .swiper-wrapper").mouseleave(function(){
+    swiperLINE1.autoplay.start();
+  });
+    
+    
+});
+
+ 
