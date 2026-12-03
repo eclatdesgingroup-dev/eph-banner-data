@@ -1,0 +1,196 @@
+
+
+jQuery(document).ready(function () {
+      var swiperCOLL1 = new Swiper('.swiperCOLL1', {
+		
+	  slidesPerView: "2",
+      spaceBetween: 10,
+
+      speed : 300,
+	  autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+      },
+          
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 10,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+          1480: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+   	   },     
+          
+          
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+ 
+    });
+    
+  $(".swiperCOLL1 .swiper-wrapper").mouseenter(function(){
+    swiperCOLL1.autoplay.stop();
+  });
+
+  $(".swiperCOLL1 .swiper-wrapper").mouseleave(function(){
+    swiperCOLL1.autoplay.start();
+  });
+    
+    
+});
+
+ 
+
+
+jQuery(document).ready(function () {
+      var swiperCOLL2 = new Swiper('.swiperCOLL2', {
+		
+	  slidesPerView: "2",
+      spaceBetween: 10,
+
+      speed : 300,
+	  autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+      },
+          
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 10,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+          1480: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+   	   },     
+          
+          
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+ 
+    });
+    
+  $(".swiperCOLL2 .swiper-wrapper").mouseenter(function(){
+    swiperCOLL2.autoplay.stop();
+  });
+
+  $(".swiperCOLL2 .swiper-wrapper").mouseleave(function(){
+    swiperCOLL2.autoplay.start();
+  });
+    
+    
+});
+
+
+
+
+jQuery(document).ready(function () {
+      var swiperCOLL3 = new Swiper('.swiperCOLL3', {
+		
+	  slidesPerView: "2",
+      spaceBetween: 10,
+
+      speed : 300,
+	  autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+      },
+          
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 10,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+          1480: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+   	   },     
+          
+          
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+ 
+    });
+    
+  $(".swiperCOLL3 .swiper-wrapper").mouseenter(function(){
+    swiperCOLL3.autoplay.stop();
+  });
+
+  $(".swiperCOLL3 .swiper-wrapper").mouseleave(function(){
+    swiperCOLL3.autoplay.start();
+  });
+    
+    
+});
+
+
+
+
+jQuery(document).ready(function () {
+      var swiperCOLL4 = new Swiper('.swiperCOLL4', {
+		
+	  slidesPerView: "2",
+      spaceBetween: 10,
+
+      speed : 300,
+	  autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+      },
+          
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 10,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+          1480: {
+            slidesPerView: 3,
+            spaceBetween: 10,
+          },
+   	   },     
+          
+          
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+ 
+    });
+    
+  $(".swiperCOLL4 .swiper-wrapper").mouseenter(function(){
+    swiperCOLL4.autoplay.stop();
+  });
+
+  $(".swiperCOLL4 .swiper-wrapper").mouseleave(function(){
+    swiperCOLL4.autoplay.start();
+  });
+    
+    
+});
+
+ 
