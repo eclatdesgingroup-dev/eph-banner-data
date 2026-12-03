@@ -1,0 +1,258 @@
+<!-- =====================================================================
+  EPH 메인 롤링배너 · 바이오보떼 사업자몰 (배너 관리 대시보드 연동)
+  - 배너 목록은 대시보드에서 관리해요. 이 파일은 고치지 않아도 돼요.
+  - 목록을 받아오면 기존 이지배너 메인 슬라이드(mainslide_pc/mobile)를 가리고 대신 보여줘요.
+  - 목록을 못 받아오면 기존 이지배너 슬라이드를 그대로 보여줘요.
+  - 되돌리기: index.html 에 넣은 불러오기 한 줄을 지우면 끝이에요.
+====================================================================== -->
+<style>
+  #ephMainslide.eph-wait { opacity: 0; }
+  #ephMainslide.eph-ready { opacity: 1; transition: opacity .25s ease; }
+  #ephMainslide .swiper-slide img { width: 100%; display: block; }
+  #ephMainslide .eph-host { position: relative; }
+  #ephMainslide .eph-tx { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; box-sizing: border-box; pointer-events: none; z-index: 3; }
+  #ephMainslide .eph-tx .eph-in { box-sizing: border-box; }
+  #ephMainslide .eph-tx .eph-l { line-height: 1.3; word-break: keep-all; white-space: pre-wrap; letter-spacing: -0.02em; }
+  #ephMainslide .eph-tx .eph-b { display: inline-block; line-height: 1; border-radius: 999px; white-space: nowrap; font-weight: 700; }
+  @keyframes ephUp { from { opacity: 0; transform: translateY(0.7em); } to { opacity: 1; transform: none; } }
+  @keyframes ephFade { from { opacity: 0; } to { opacity: 1; } }
+  /* 슬라이드가 정상으로 움직일 때만 글자를 숨겼다가, 그 슬라이드가 화면에 오면 줄마다 순서대로 나타나요 (슬라이드가 안 움직이면 글자는 그냥 보여요) */
+  #ephMainslide .swiper-container-initialized .eph-tx[data-an="up"] .eph-a,
+  #ephMainslide .swiper-initialized .eph-tx[data-an="up"] .eph-a,
+  #ephMainslide .swiper-container-initialized .eph-tx[data-an="fade"] .eph-a,
+  #ephMainslide .swiper-initialized .eph-tx[data-an="fade"] .eph-a { opacity: 0; }
+  #ephMainslide .swiper-slide-active .eph-tx[data-an="up"] .eph-a { animation: ephUp .7s cubic-bezier(.2,.7,.2,1) var(--d,0s) both; }
+  #ephMainslide .swiper-slide-active .eph-tx[data-an="fade"] .eph-a { animation: ephFade .8s ease var(--d,0s) both; }
+</style>
+
+<article class="mainslide mainSection2 swiper-container-wrap" id="ephMainslide"></article>
+
+<script>
+(function () {
+  var DATA_URL = 'https://eclatdesgingroup-dev.github.io/eph-banner-data/data/biobotte.json';
+  var CACHE_KEY = 'eph_mainslide_biobotte_v4';
+  var CACHE_MAX_AGE = 7 * 24 * 3600 * 1000;
+  var WAIT_LIMIT = 1500;
+  var DESIGN_W = { pc: 1920, mo: 750 };   // 대시보드에서 글자 크기를 정하는 기준 폭 (권장 이미지 폭과 같아요)
+
+  var box = document.getElementById('ephMainslide');
+  if (!box) return;
+
+  // 기존 이지배너 메인 슬라이드를 잠시 가려둬요 (이 코드가 실행될 때만 가려지니, 오류가 나도 기존 배너는 그대로 보여요)
+  var hideStyle = document.createElement('style');
+  hideStyle.textContent = 'article.mainslide:not(#ephMainslide){display:none !important;}';
+  (document.head || document.documentElement).appendChild(hideStyle);
+
+  var shownKey = '';
+  var boundaryTimer = null;
+  var usingOurs = false;
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function readCache() {
+    try {
+      var c = JSON.parse(window.localStorage.getItem(CACHE_KEY) || 'null');
+      if (!c || !c.savedAt || Date.now() - c.savedAt > CACHE_MAX_AGE) return null;
+      return c.data;
+    } catch (e) { return null; }
+  }
+  function writeCache(data) {
+    try { window.localStorage.setItem(CACHE_KEY, JSON.stringify({ savedAt: Date.now(), data: data })); } catch (e) {}
+  }
+  function activeLists(data) {
+    if (!data || data.disabled || !data.rolling) return null;
+    var now = Date.now(), pc = [], mo = [];
+    for (var i = 0; i < data.rolling.length; i++) {
+      var b = data.rolling[i];
+      if (!b || !b.pc) continue;
+      if (b.start && Date.parse(b.start) > now) continue;
+      if (b.end && Date.parse(b.end) <= now) continue;
+      var d = b.device || 'all';
+      if (d === 'all' || d === 'pc') pc.push(b);
+      if (d === 'all' || d === 'mo') mo.push(b);
+    }
+    // PC·모바일 중 하나라도 비면 기존 이지배너를 그대로 써요 (화면이 비지 않게)
+    return (pc.length && mo.length) ? { pc: pc, mo: mo } : null;
+  }
+  function scheduleNextBoundary(data) {
+    if (boundaryTimer) { clearTimeout(boundaryTimer); boundaryTimer = null; }
+    if (!data || !data.rolling) return;
+    var now = Date.now(), next = null;
+    data.rolling.forEach(function (b) {
+      [b.start, b.end].forEach(function (t) {
+        var ms = t ? Date.parse(t) : NaN;
+        if (!isNaN(ms) && ms > now && (next === null || ms < next)) next = ms;
+      });
+    });
+    if (next !== null && next - now < 6 * 3600 * 1000) {
+      boundaryTimer = setTimeout(function () { apply(data); }, next - now + 1000);
+    }
+  }
+
+  /* ===== EPH 글자 디자인 (대시보드 미리보기와 쇼핑몰이 같은 코드로 그려요) ===== */
+  function ephTxCfg(text) {
+    if (typeof text !== 'string' || text.charAt(0) !== '{') return null;
+    try { var c = JSON.parse(text); return c && c.eph === 1 ? c : null; } catch (e) { return null; }
+  }
+  function ephTxHtml(c, designW) {
+    var enc = function (s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+    var u = function (px) { return 'calc(var(--eu,1px)*' + (Number(px || 0) / designW * 100).toFixed(4) + ')'; };
+    var col = function (v, d) { return /^#[0-9a-fA-F]{3,8}$/.test(String(v || '')) ? v : d; };
+    var x = { left: 'left', center: 'center', right: 'right' }[c.x] || 'right';
+    var y = { top: 'top', middle: 'middle', bottom: 'bottom' }[c.y] || 'middle';
+    var jc = { left: 'flex-start', center: 'center', right: 'flex-end' }[x];
+    var ai = { top: 'flex-start', middle: 'center', bottom: 'flex-end' }[y];
+    var w = Math.min(100, Math.max(20, Number(c.w) || 50));
+    var an = { up: 'up', fade: 'fade', none: 'none' }[c.an] || 'up';
+    var di = 0;
+    var dl = function () { return ';--d:' + (0.15 + 0.12 * (di++)).toFixed(2) + 's'; };
+    var h = '<div class="eph-tx" data-an="' + an + '" style="justify-content:' + jc + ';align-items:' + ai + ';padding:' + u(c.py == null ? 60 : c.py) + ' ' + u(c.px == null ? 120 : c.px) + '">' +
+      '<div class="eph-in" style="width:' + w + '%;text-align:' + x + '">';
+    var n = 0;
+    (c.lines || []).forEach(function (l) {
+      if (!l || !String(l.t || '').trim()) return;
+      var s = Number(l.s) || 24;
+      h += '<div class="eph-l eph-a" style="font-size:' + u(s) + ';font-weight:' + (Number(l.w) || 400) + ';color:' + col(l.c, '#191F28') +
+        ';margin-top:' + (n ? u(l.g == null ? Math.round(s * 0.45) : l.g) : '0') + dl() + '">' + enc(l.t) + '</div>';
+      n++;
+    });
+    var b = c.btn;
+    if (b && b.on && String(b.t || '').trim()) {
+      var s2 = Number(b.s) || 16;
+      var styles = {
+        dark: 'background:#111111;color:#ffffff;',
+        light: 'background:#ffffff;color:#111111;',
+        brand: 'background:#16857A;color:#ffffff;',
+        line: 'background:transparent;color:#111111;box-shadow:inset 0 0 0 ' + u(2) + ' #111111;',
+        custom: 'background:' + col(b.bg, '#111111') + ';color:' + col(b.fg, '#ffffff') + ';'
+      };
+      h += '<div class="eph-a" style="margin-top:' + (n ? u(s2 * 1.8) : '0') + dl() + '"><span class="eph-b" style="font-size:' + u(s2) + ';padding:' + u(s2 * 1.05) + ' ' + u(s2 * 2.1) + ';' +
+        (styles[b.st] || styles.dark) + '">' + enc(b.t) + '</span></div>';
+    }
+    return h + '</div></div>';
+  }
+  function ephFit(root) {
+    if (!root) return;
+    var hs = root.querySelectorAll('.eph-host');
+    for (var i = 0; i < hs.length; i++) {
+      var wd = hs[i].clientWidth;
+      if (wd) hs[i].style.setProperty('--eu', (wd / 100) + 'px');
+    }
+  }
+
+  // 원래 이지배너 슬라이드와 같은 틀 (스킨이 이 틀을 보고 슬라이드를 자동으로 움직여요)
+  function slideHtml(b, useMobile) {
+    var src = useMobile && b.mo ? b.mo : b.pc;
+    var href = b.link ? esc(b.link) : 'javascript:;';
+    var target = b.newWindow ? '_blank' : '_self';
+    var img = '<img src="' + esc(src) + '" alt="' + esc(b.title) + '">';
+    var cfg = ephTxCfg(b.text);
+    var inner;
+    if (cfg) {
+      // 대시보드 "글자 디자인"으로 만든 글자: 대시보드 미리보기와 같은 모양으로 그려요
+      inner = '<div class="eph-host">' + img + ephTxHtml(cfg, useMobile ? DESIGN_W.mo : DESIGN_W.pc) + '</div>';
+    } else {
+      // 이지배너에서 가져온 글자(HTML)는 스킨 꾸밈 그대로 살려요
+      inner = img + (b.text ? '<div class="textwrap">' + b.text + '</div>' : '');
+    }
+    return '<li class="swiper-slide"><a href="' + href + '" target="' + target + '" class="link">' + inner + '</a></li>';
+  }
+  function wrapHtml(list, device) {
+    var cls = device === 'pc' ? 'D1W' : 'D1TMB';
+    var nav = device === 'pc'
+      ? '<div class="swiper-button-prev -hmos -sl -ahide"></div><div class="swiper-button-next -hmos -sl -ahide"></div>'
+      : '';
+    return '<div class="' + cls + ' bannerwrap swiper-container swiper-lazy-init" data-lazy="false" data-loop="' + (list.length > 1) +
+      '" data-autoplay="' + (list.length > 1) + '" data-effect="slide" data-delay="4000" data-autoHeight="true">' +
+      '<ul class="swiper-wrapper">' + list.map(function (b) { return slideHtml(b, device === 'mo'); }).join('') + '</ul>' +
+      nav + '<div class="swiper-pagination" data-type="rbar"></div></div>';
+  }
+  // 배너 높이를 몰 권장 비율로 고정 (사이즈가 섞여도 출렁이지 않게)
+  // 비율이 다른 이미지는 자르지 않고 칸 안에 맞춰 보여줘요 (남는 부분은 여백)
+  function ratioCss(ratio) {
+    if (!ratio) return '';
+    var css = '';
+    var ok = function (r) { return /^[0-9.]+\s*\/\s*[0-9.]+$/.test(String(r || '')); };
+    if (ok(ratio.pc)) css += '#ephMainslide .D1W .swiper-slide img{aspect-ratio:' + ratio.pc + ';object-fit:contain;height:auto;background:#fff;}';
+    if (ok(ratio.mo)) css += '#ephMainslide .D1TMB .swiper-slide img{aspect-ratio:' + ratio.mo + ';object-fit:contain;height:auto;background:#fff;}';
+    return css ? '<style>' + css + '</style>' : '';
+  }
+
+  // 스킨 자동 실행이 늦거나 안 되면 직접 슬라이드 시작 (안전장치)
+  function ensureSwiper() {
+    setTimeout(function () {
+      if (typeof Swiper === 'undefined') return;
+      var els = box.querySelectorAll('.swiper-container');
+      for (var i = 0; i < els.length; i++) {
+        var el = els[i];
+        if (el.swiper) continue;
+        var n = el.querySelectorAll('.swiper-slide').length;
+        try {
+          new Swiper(el, {
+            loop: n > 1, autoHeight: true, speed: 500,
+            autoplay: n > 1 ? { delay: 4000, disableOnInteraction: false } : false,
+            navigation: { nextEl: el.querySelector('.swiper-button-next'), prevEl: el.querySelector('.swiper-button-prev') },
+            pagination: { el: el.querySelector('.swiper-pagination'), type: 'progressbar' }
+          });
+        } catch (e) {}
+      }
+    }, 2500);
+  }
+
+  function useOriginal() {
+    // 우리 목록을 못 쓰면 기존 이지배너 슬라이드를 보여줘요
+    if (usingOurs) return;
+    if (hideStyle && hideStyle.parentNode) hideStyle.parentNode.removeChild(hideStyle);
+    box.style.display = 'none';
+  }
+  function render(lists, ratio) {
+    var key = JSON.stringify([lists.pc, lists.mo, ratio || null]);
+    if (key === shownKey) return;
+    shownKey = key;
+    usingOurs = true;
+    // 틀을 통째로 새로 넣어야 스킨이 새 슬라이드로 인식해요
+    box.innerHTML = '';
+    var holder = document.createElement('div');
+    holder.innerHTML = ratioCss(ratio) + wrapHtml(lists.pc, 'pc') + wrapHtml(lists.mo, 'mo');
+    while (holder.firstChild) box.appendChild(holder.firstChild);
+    ensureSwiper();
+    // 글자 크기를 배너 폭에 맞춰요 (슬라이드 복제본이 생긴 뒤에도 다시 맞춤)
+    [0, 300, 1200, 2700].forEach(function (ms) { setTimeout(function () { ephFit(box); }, ms); });
+  }
+  var fitTimer = null;
+  window.addEventListener('resize', function () { clearTimeout(fitTimer); fitTimer = setTimeout(function () { ephFit(box); }, 150); });
+  function show() {
+    box.className = box.className.replace(/\beph-wait\b/, '').trim() + ' eph-ready';
+  }
+  function apply(data) {
+    var lists = activeLists(data);
+    if (lists) { render(lists, data.ratio); show(); } else { useOriginal(); }
+    scheduleNextBoundary(data);
+  }
+
+  var cached = readCache();
+  if (cached && activeLists(cached)) {
+    apply(cached);
+  } else {
+    box.className += ' eph-wait';
+    setTimeout(function () { if (!usingOurs) useOriginal(); }, WAIT_LIMIT);
+  }
+
+  var url = DATA_URL + '?t=' + Math.floor(Date.now() / 60000);
+  var done = function (data) { if (data && data.rolling) { writeCache(data); apply(data); } else if (!usingOurs) { useOriginal(); } };
+  try {
+    if (window.fetch) {
+      fetch(url, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(done).catch(function () { if (!usingOurs) useOriginal(); });
+    } else {
+      var xhr = new XMLHttpRequest();
+      xhr.open('GET', url, true);
+      xhr.onload = function () { try { done(xhr.status === 200 ? JSON.parse(xhr.responseText) : null); } catch (e) { useOriginal(); } };
+      xhr.onerror = function () { useOriginal(); };
+      xhr.send();
+    }
+  } catch (e) { useOriginal(); }
+})();
+</script>
