@@ -1,0 +1,7 @@
+.LINE1area { margin-top:-70px;}
+.swiperLINE1 { width:100%;  overflow:hidden; text-align:center;}
+.swiperLINE1 .swiper-slide { width:100%; }
+.swiperLINE1 .swiper-slide img { width:100%; border-radius:12px; }
+ 
+
+ 
