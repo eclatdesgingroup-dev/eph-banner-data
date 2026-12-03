@@ -1,0 +1,158 @@
+ 
+.swiperEXHI_bg {  position:relative; width:100%; height:auto;  
+	background:#f9f9f9 url(/han/images/bg/bg_exhibit.jpg) 50% 0  fixed;
+    padding:120px 0 90px; 
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+}
+
+.swiperEXHI_warp {
+ 	position:relative; display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: space-between;    
+}
+ 
+
+.exhibit_left {
+ 	position:relative;
+	flex-basis: 25%;
+    width: 25%;
+ 	flex-grow: 1;
+    margin-right:3%;
+	z-index: 12;
+	text-align:left;
+}
+
+.exhibit_left h3 {  position:relative; font-size:37px; line-height:46px; color:#fff; font-weight:600;  margin-top:23%;  }
+.exhibit_left h3 span {  font-weight:400; font-size:23px; line-height:23px;  color:#eee; margin-top:5%; display:block; clear:both;  }
+.exhibit_left a:hover { text-decoration:none !important;  }
+.exhibit_left .btn { width:160px; height:40px; line-height:40px; font-size:12px; color:#fff; font-weight:500; margin-top:20%; border:2px solid #fff;  text-align:center;}
+.exhibit_left:hover .btn { background:#fff; color:#111; }
+
+
+.swiperEXHI_warp .ec-base-product ul.prdList > li.item { background:#fff; padding-bottom:20px; border-radius:12px; }
+.swiperEXHI_warp .ec-base-product .prdList .description {  margin:10px auto 0; padding:0 12px;  }
+.swiperEXHI_warp .ec-base-product .prdList .description .perhan {  }
+.swiperEXHI_warp .ec-base-product .prdList .thumbnail .wish { right:10px; }
+
+
+
+.swiperEXHI {
+	flex-basis: 70%;
+    width: 70%;
+ 	flex-grow: 1;
+ 	align-content: flex-end; 
+}
+.swiperEXHI .swiper-slide {
+
+}
+.swiperEXHI .swiper-button-next, .swiperEXHI .swiper-button-prev {
+	top:50%;
+}
+.swiperEXHI .swiper-button-prev {
+    left:29% !important;
+	margin-left:-35px;
+    
+}
+.swiperEXHI .swiper-button-prev:after {
+	content:none !important;
+}
+.swiperEXHI .swiper-button-next {
+	right:-35px !important;
+}
+.swiperEXHI .swiper-button-next:after {
+	content:none !important;
+}
+ 
+
+/* 페이징 */
+.swiperEXHI .swiper-pagination {
+    text-align:left; 
+    bottom:15% !important; 
+    left:0%;
+}
+.swiperEXHI .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    border-radius:2px !important;
+    background:#fff;
+    opacity:.5;
+}  
+.swiperEXHI .swiper-pagination-bullet-active {
+    background:#ffff00 !important;
+    opacity:1;
+}
+
+
+/********************* pc 1025-1479 *********************/
+@media all and (min-width:1025px) and (max-width:1479px) {
+    
+.exhibit_left {
+ 	position:relative;
+	flex-basis: 35%;
+    width: 35%;
+ 	flex-grow: 1;
+    margin-right:3%;
+	z-index: 12;
+	text-align:left;
+}
+
+.swiperEXHI {
+	flex-basis: 60%;
+    width: 60%;
+ 	flex-grow: 1;
+ 	align-content: flex-end; 
+}
+    
+.swiperEXHI .swiper-button-prev {
+    left:39% !important;
+    
+}
+ 
+}
+
+
+
+
+
+/********************* Mobile / Tablet *********************/
+@media all and (max-width:1024px) {
+
+.swiperEXHI_bg {  
+    padding:50px 0 20px; 
+}
+    
+.swiperEXHI_warp {
+ 	display: flex; flex-direction: column; flex-wrap: nowrap; justify-content: space-between;    
+}
+    
+.swiperEXHI { 
+	flex-basis: 100%;
+    width: 100%;
+    overflow:visible !important;
+}
+ 
+.exhibit_left { 
+    flex-basis: 100%;
+    width: 100%;
+    margin-right:0%;
+    text-align:center;
+ }
+    
+.exhibit_left h3 { font-size:27px; line-height:33px; margin-top:0px;  }
+.exhibit_left h3 span {  font-size:18px; line-height:18px;margin-top:20px; }
+.exhibit_left .btn { margin:30px auto 50px; }
+
+.swiperEXHI .swiper-button-prev {
+	display:none;
+}
+
+.swiperEXHI .hanarrR.swiper-button-next {
+	display:none;
+}
+    
+.swiperEXHI .swiper-pagination {
+    display:none;
+}
+}
+
