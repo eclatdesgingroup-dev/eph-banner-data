@@ -1,0 +1,6 @@
+<!-- 라인배너 - 이미지/링크 교체영역 --> 
+
+              <li class="swiper-slide"><a href="#"><img src="/han/images/lineba/1.jpg"></a></li>
+              <li class="swiper-slide"><a href="#"><img src="/han/images/lineba/2.jpg"></a></li>
+              
+   
