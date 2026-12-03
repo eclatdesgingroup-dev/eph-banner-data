@@ -1,0 +1,208 @@
+<!--@css(/_d1/css/footer.css)-->
+
+<div id="sidefixedwrap">
+    
+    <a client_n_link="callnumber" class="callbtn D1TMF" href="javascript:;" target="_blank">
+        <!--<img src="//ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/design102/breeze_s6/skinImg/icon_call_btn_b.svg" alt="">-->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+             class="icon-call" fill="none"
+             stroke="currentColor" stroke-width="0.75"
+             stroke-linecap="butt" stroke-linejoin="miter"
+             aria-hidden="true" style="vector-effect: non-scaling-stroke;">
+            <path d="M5 12a7 7 0 0 1 14 0"/>
+            <path d="M5 12v3.2A2.3 2.3 0 0 0 7.3 17.5H8v-6H7.3A2.3 2.3 0 0 0 5 12z"/>
+            <path d="M19 12v3.2a2.3 2.3 0 0 1-2.3 2.3H16v-6h.7A2.3 2.3 0 0 1 19 12z"/>
+            <path d="M10.4 19c.6.6 1.4 1 2.3 1H15a1.6 1.6 0 0 0 1.6-1.6"/>
+        </svg>
+    </a>    
+    <a href="javascript:;" class="navertalkbtn" client_p_link="ntalkurl"><img src="//ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/design102/breeze_s6/skinImg/icon_navertalk_512.svg" alt="네이버톡톡 상담"></a>
+    <a href="javascript:;" class="kakaotalkbtn" client_p_link="ktalkurl"><img src="//ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/design102/breeze_s6/skinImg/icon_kakaotalk_512.svg" alt="카카오톡 상담"></a>
+    <a href="javascript:;" class="recentbtn spbtn"><img src="//ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/design102/breeze_s6/skinImg/icon_recent_b.svg" alt=""></a>
+    <a href="javascript:;" class="gotop spbtn"><img src="//ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/design102/breeze_s6/skinImg/icon_arrowup_b.svg" alt=""></a>
+</div>
+
+<div id="recentasidepopup" class="recentasidepopup">
+    <div class="tit"><h2>최근 본 상품</h2><a href="javascript:;" class="closebtn"></a></div>
+    <div class="loading"><i class="xi-spin xi-spinner-1"></i></div>
+    <div class="empty">최근 본 상품이 없습니다.</div>
+    <div class="inner type1"></div>
+    <a href="/product/recent_view_product.html" class="more">전체보기</a>
+</div>
+
+
+<footer id="footer" module="Layout_footer">
+    <div class="-frame">
+        <div class="inner -flex">
+            <div class="f01 -flex D1W">
+                <div class="companyinfobox">
+                    <h1 d1-easybanner-module="logo" hidden class="logowrap">
+                        <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a></div>
+                    </h1>
+                    <div class="companyinfo">
+                        <ul class="-flex column">
+                            <li class="-flex">
+                                <span><b>상호 </b>{$company_name}</span>
+                                <span><b>대표 </b>{$president_name}</span>
+                                <span><b>전화번호 </b>{$phone}</span>
+                                <span class="{$fax|display}"><b>팩스 </b>{$fax}</span> 
+                                <span class="{$cpo_email|display}"><b>개인정보취급관리자 </b><a href="mailto:{$cpo_email}">{$cpo_name}</a></span>                  
+                                <span class="{$network_regno|display}"><b>통신판매신고번호 </b>{$network_regno}</span>
+                                <span class="{$company_regno|display}"><b>사업자등록번호 </b>{$company_regno} {$biz_no_link}</span>
+                                <span><b>주소 </b>{$mall_zipcode} {$mall_addr1} {$mall_addr2}</span>
+                                <span client="retData1"></span>
+                                <span client="retData2"></span>
+                                <span client="retData3"></span>
+                                <span client="retData4"></span>
+                                <span client="retData5"></span>  
+                            </li>
+                            <li class="-flex">
+                                <span class="copyright">Copyright &copy; <strong>{$mall_name}</strong>. All rights reserved.</span>
+                                <span class="hostingby"><a href="//www.cafe24.com/" target="_blank">hosting by cafe24</a></span>
+                                <span class="designby"><a href="//design102.co.kr" target="_blank">design by design102</a></span>
+                            </li>
+                            <li class="-flex">
+                                <span class="escrowinfo D1W">고객님은 안전거래를 위해 현금 등으로 결제시 저희 쇼핑몰에서 가입한 PG사의 구매안전 서비스를 이용하실 수 있습니다. <a href="javascript:;" client_p_link="escrowurl">[서비스 가입사실 확인]</a></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div> 
+            </div>
+            <div class="f02 -flex">
+                <div class="csinfo">
+                    <h3>고객만족센터</h3>
+                    <ul>
+                        <li><span client="callnumber"></span></li>
+                        <li><span client="callnumber2"></span></li>
+                        <li><span client="openinfo1"></span></li>
+                        <li><span client="openinfo2"></span></li>
+                        <li><span client="openinfo3"></span></li>
+                        <li><span client="openinfo4"></span></li>
+                        <li><span client="openinfo5"></span></li>
+                        <li><span client="openinfo6"></span></li>
+                        <li><span client="openinfo7"></span></li>
+                    </ul>                    
+                    <div class="D1TMB"><a client_n_link="callnumber" class="callbtn -flex">고객센터 연결</a></div>
+                </div>
+                <div class="bankinfo">
+                    <h3>무통장 계좌 정보</h3>
+                    <ul>
+                        <li class="-flex"><span client="bank1a"></span><span client="bank1b"></span></li>
+                        <li class="-flex"><span client="bank2a"></span><span client="bank2b"></span></li>
+                        <li class="-flex"><span client="bank3a"></span><span client="bank3b"></span></li>
+                        <li class="-flex"><span client="bank4a"></span><span client="bank4b"></span></li>
+                        <li class="-flex"><span client="bank5a"></span><span client="bank5b"></span></li>
+                        <li class="-flex"><span client="bank6a"></span><span client="bank6b"></span></li>
+                        <li class="-flex"><span client="bank7a"></span><span client="bank7b"></span></li>
+                        <li><span client="account"></span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="f03 D1TMB">
+                <div class="companyinfobox">
+                    <details>
+                        <summary>{$company_name} 사업자 정보</summary>
+                        <div class="companyinfo">
+                            <ul class="-flex column">
+                                <li class="-flex">
+                                    <span><b>상호 </b>{$company_name}</span>
+                                    <span><b>대표 </b>{$president_name}</span>
+                                    <span><b>전화번호 </b>{$phone}</span>
+                                    <span class="{$fax|display}"><b>팩스 </b>{$fax}</span> 
+                                    <span class="{$cpo_email|display}"><b>개인정보취급관리자 </b><a href="mailto:{$cpo_email}">{$cpo_name}</a></span>                  
+                                    <span class="{$network_regno|display}"><b>통신판매신고번호 </b>{$network_regno}</span>
+                                    <span class="{$company_regno|display}"><b>사업자등록번호 </b>{$company_regno} {$biz_no_link}</span>
+                                    <span><b>주소 </b>{$mall_zipcode} {$mall_addr1} {$mall_addr2}</span>
+                                    <span client="retData1"></span>
+                                    <span client="retData2"></span>
+                                    <span client="retData3"></span>
+                                    <span client="retData4"></span>
+                                    <span client="retData5"></span>  
+                                </li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>        
+    </div>
+    <div class="fbottom">
+        <div class="-frame -flex">
+            <div class="D1TMB mcopyright">Copyright &copy; <strong>{$mall_name}</strong>. All rights reserved.</div>
+            <div class="snsinfo">
+                <ul class="-flex"><!--@import(/_d1/set/snsinfo.html)--></ul>
+            </div>
+            <div class="quicklink">
+                <ul class="-flex">
+                    <li><a href="/shopinfo/company.html">회사소개</a></li>
+                    <li><a href="/member/mall_agreement.html">이용약관</a></li>
+                    <li><a href="/member/privacy.html"><strong>개인정보처리방침</strong></a></li>
+                    <li><a href="/shopinfo/guide.html">이용안내</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- 결제를 위한 필수 영역 -->
+<div id="progressPaybar" style="display:none;">
+    <div id="progressPaybarBackground" class="layerProgress"></div>
+    <div id="progressPaybarView">
+        <p class="graph">현재 결제가 진행중입니다.</p>
+        <p class="txt">
+            본 결제 창은 결제완료 후 자동으로 닫히며, <br>
+            결제 진행 중에 본 결제 창을 닫으시면<br>
+            주문이 되지 않으니 <br>
+            결제 완료 될 때 까지 닫지 마시기 바랍니다.
+        </p>
+    </div>
+</div>
+<!--
+<div id="progressPaybar" style="display:none;">
+    <div id="progressPaybarBackground" class="layerProgress"></div>
+    <div id="progressPaybarView">
+        <div class="box">
+            <p class="graph">
+                <span><img src="//img.echosting.cafe24.com/skin/base_ko_KR/layout/txt_progress.gif" alt="현재 결제가 진행중입니다." /></span>
+                <span><img src="//img.echosting.cafe24.com/skin/base/layout/img_loading.gif" alt="" /></span>
+            </p>
+            <p class="txt">
+                본 결제 창은 결제완료 후 자동으로 닫히며,결제 진행 중에 본 결제 창을 닫으시면<br />
+                주문이 되지 않으니 결제 완료 될 때 까지 닫지 마시기 바랍니다.
+            </p>
+        </div>
+    </div>
+</div>
+-->
+<!-- // 결제를 위한 필수 영역 -->
+
+<div module="Layout_multishopShipping">
+    <!--@css(/layout/basic/css/ec-base-layer.css)-->
+    <!--@css(/css/module/layout/multishopShipping.css)-->
+    <!--@js(/js/module/layout/multishopShipping.js)-->
+    <div class="dimmed"></div>
+    <div class="worldshipLayer ec-base-layer">
+        <div class="header">
+            <h3>WORLD SHIPPING</h3>
+        </div>
+        <div class="content">
+            <p class="desc">PLEASE SELECT THE DESTINATION COUNTRY AND LANGUAGE :</p>
+            <div class="select">
+                <select module="Layout_multishopShippingCountrylist">
+                    <option value="{$country_code}"{$country_default_selected}>SHIPPING TO : {$country_name}</option>
+                    <option value="{$country_code}"{$country_default_selected}>SHIPPING TO : {$country_name}</option>
+                </select>
+            </div>
+            <div class="select">
+                <select module="Layout_multishopShippingLanguagelist">
+                    <option value="{$shop_domain}"{$shop_default_selected}>LANGUAGE : {$shop_language_name}</option>
+                    <option value="{$shop_domain}"{$shop_default_selected}>LANGUAGE : {$shop_language_name}</option>
+                </select>
+            </div>
+        </div>
+        <div class="ec-base-button">
+            <a href="#none" class="btnSubmitFix sizeS">GO</a>
+        </div>
+        <a href="#none" class="close"><img src="//img.echosting.cafe24.com/skin/base/common/btn_close.gif" width="13" height="13" alt="close" /></a>
+    </div>
+</div>
