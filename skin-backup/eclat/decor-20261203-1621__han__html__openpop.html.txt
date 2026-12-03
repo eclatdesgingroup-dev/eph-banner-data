@@ -1,0 +1,47 @@
+<!--@js(/han/js/openpop.js)-->
+<!--@css(/han/css/openpop.css)-->
+
+<div class="MainSec20">
+    
+    
+<div id="openpop">
+  <div class="reveal-modal-bg"></div>
+    
+    
+  <div id="openpopror" class="swiperOPEN"> 
+    <div class="swiper-wrapper"> 
+            
+ 
+    <!-- 오픈팝업 - 이미지/링크/텍스트 교체영역 --> 
+ 	<!--@import(/han/html/openpopimg.html)--> 
+ 
+            
+    </div>
+ 
+     <!-- 페이징 -->
+     <div class="swiper-pagination"></div>
+    
+
+    <div class="openpop_close">
+      <div id="openpopckbox" class="trans3">
+        <input type="checkbox" class="openpopck" value="쿠키" onClick="setCookie('openpop', '', 1)">
+        <p class="openpopck_in">오늘 하루 열지 않기</p> 
+      </div>
+      <i class="fa fa-times fa-2x" aria-hidden="true"></i> 
+      </div>
+      
+      
+  </div>
+</div>
+
+
+<!-- 팝업 다시보기 -->
+<div class="openpop_open hangrd_1 pogrd_hov2">
+ 
+    <p>첫구매<br>이벤트</p>
+ 	<div class="openpop_open_in">  </div> 
+ 
+</div>
+
+
+</div>
