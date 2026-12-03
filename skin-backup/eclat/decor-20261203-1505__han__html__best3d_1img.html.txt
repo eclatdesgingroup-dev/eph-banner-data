@@ -1,0 +1,24 @@
+<!-- ------- 슬라이드 1 좌측 이미지 --------- -->  
+
+
+
+        
+        <div class="text_best text_best1"> 
+			<a href="https://ephebia.com/product/list.html?cate_no=44"> <!-- 클릭시 링크 -->
+       			 <h3 style="color: #282828;">  
+                      
+          		 	 
+                     <!-- 큰 텍스트 -->
+                      
+         		  <span style="color: #282828;">
+                       <br>
+                      <br>
+                      <br> <!-- 작은 텍스트 --> 
+                  </span>  
+                      
+                  </h3>  
+                
+                  <div class="btn" style="background-color: #5f258a; color: #fff;">MORE+</div>
+		    </a>  
+      </div>
+        
