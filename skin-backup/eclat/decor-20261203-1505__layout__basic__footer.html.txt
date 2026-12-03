@@ -1,0 +1,166 @@
+ 
+<!--@css(/css/module/layout/footer.css)--> 
+
+
+<!-- 모바일 하단바-->
+<div class="bottom-nav RMB RTB" ez-module="bottom-navigation">
+    <ul class="bottom-nav__tabBar">
+        <li><button type="button" class="btnNav eNavFold"><i aria-hidden="true" class="icon icoNav"></i>네비게이션</button></li>
+        <li><button type="button" class="btnSearch eSearch"><!--@import(/svg/icon-search.html)-->검색</button></li>
+        <li><a href="/"><!--@import(/svg/icon-home.html)-->홈</a></li>
+        <li module="Layout_stateLogon"><a href="/order/basket.html"><!--@import(/svg/icon-cart.html)-->Cart <span class="count {$basket_count_display|display} {$basket_count_display_class}"><span class="{$basket_count_class}">{$basket_count}</span></span></a></li>
+        <li module="Layout_stateLogoff"><a href="/order/basket.html"><!--@import(/svg/icon-cart.html)-->Cart <span class="count {$basket_count_display|display} {$basket_count_display_class}"><span class="{$basket_count_class}">{$basket_count}</span></span></a></li>
+        <li><a href="/myshop/index.html"><!--@import(/svg/icon-user.html)-->마이쇼핑</a></li>
+    </ul>
+    <div class="bottom-nav__top">
+         <!--@import(/han/html/snslink.html)--> 
+        <a href="#wrap" title="화면 최상단으로 이동하기"><!--@import(/svg/icon-quick-arrow.html)--></a>
+    </div>
+</div>
+
+
+
+
+  
+<footer id="footer">
+     
+    
+    
+  <div class="inner" module="Layout_footer">
+      
+        <!-- 하단로고
+		<div class="bt_logo" module="Layout_LogoBottom"><a href="/">{$mall_name}</a></div> 
+		-->
+      
+		<div class="bt_util">
+			<ul>
+                
+        <!--------------------------------///-------------------------------->
+ 
+          <!-- 회사소개, 브랜드소개, 포트폴리오 외 버튼 --> 
+          <!--@import(/han/html/bt_util.html)--> 
+ 
+        <!--------------------------------///-------------------------------->
+                
+			</ul>
+		</div><!-- //bt_util -->
+
+		<div class="bt_wrap">
+            
+       
+			<div class="bt_info">
+				<div class="title">쇼핑몰 기본정보</div>
+                <div class="bt_info_list" data-ez-role="list">
+                  <div><span>상호명</span> <span>{$company_name}</span></div>
+				  <div><span>대표자명</span> <span>{$president_name}</span></div>
+				  <div><span>사업장 주소</span> <span>{$mall_zipcode} {$mall_addr1} {$mall_addr2}</span></div>
+				  <div><span>대표 전화</span> <span>{$phone}</span></div>
+				  <div><span>사업자 등록번호</span> <span>{$company_regno}</span></div>
+				  <div><span>통신판매업 신고번호</span> <span>{$network_regno} {$biz_no_link}</span></div>
+				  <div><span>개인정보보호책임자</span> <span>{$cpo_name}</span></div>
+			  </div><!-- //bt_info_list -->
+			</div><!-- //bt_info -->
+            
+ 
+            
+             
+            
+         <div class="bt_wrap_tablet">  
+            
+                       
+			<div module="Layout_Info" class="bt_cscenter MainSec23-1">
+				<div class="title">고객센터 정보</div>
+				<div>
+        <!--------------------------------///-------------------------------->          
+                    
+			    	<!-- 푸터/게시판메인/우측바 cs 정보 --> 
+					<!--@import(/han/html/csarea.html)-->
+			
+        <!--------------------------------///-------------------------------->
+
+          <!-- 결제정보 --> 
+          <!--@import(/han/html/bt_bank.html)--> 
+ 
+        <!--------------------------------///-------------------------------->
+                
+				</div><!-- //bt_txt02 -->
+			</div><!-- //bt_bank -->
+ 
+
+		</div><!-- //bt_wrap -->
+       </div><!-- //bt_wrap_tablet --> 
+      
+      
+  
+		<div class="bt_wrap2">
+
+		   <div class="bt_escrow MainSec23-3"><!-- 구매안전서비스 -->
+                
+        <!--------------------------------///-------------------------------->
+ 
+          <!-- 구매안전서비스 배너/링크 --> 
+          <!--@import(/han/html/bt_escrow.html)--> 
+ 
+        <!--------------------------------///-------------------------------->
+                
+		   </div><!-- //bt_escrow -->
+
+
+			<div class="MainSec23-4">
+            <div class="bt_sns">    
+                
+        <!--------------------------------///-------------------------------->
+ 
+          <!-- sns --> 
+          <!--@import(/han/html/bt_sns.html)--> 
+ 
+        <!--------------------------------///-------------------------------->
+                
+             </div>   
+			</div><!-- //bt_sns -->
+            
+		</div><!-- //bt_wrap2 -->
+      
+      
+      
+		<div class="bt_wrap3">
+			<div class="bt_copyright">
+				Copyright © {$mall_name}. All Rights Reserved. Hosting by Cafe24 Corp.
+			</div><!-- //bt_copyright -->
+
+		  <div class="MainSec23-5">   
+            <div class="bt_footlink">
+           
+        <!--------------------------------///-------------------------------->
+ 
+          <!-- 푸터링크아이콘 --> 
+          <!--@import(/han/html/bt_footlink.html)--> 
+ 
+        <!--------------------------------///-------------------------------->
+                
+             </div>   
+			</div><!-- //bt_footlink -->
+		</div><!-- //bt_wrap3 -->
+      
+    </div><!-- //inner -->
+</footer>
+
+
+
+
+<div module="Layout_SearchHeader" class="popsearch">
+	<!--
+		$product_page=/product/detail.html
+		$category_page=/product/list.html
+	-->
+	<div class="title">SEARCH</div>
+	<fieldset>
+		<legend>검색</legend>
+		{$form.keyword}<button type="button" class="btnDelete">삭제</button><button type="button" class="btnSearch" onclick="{$action_search_submit}"><!--@import(/svg/icon-search.html)--> 검색</button><ul class="autoDrop" id="{$search_auto_id}"></ul>
+	</fieldset>
+ 
+	<button type="button" class="btnClose"><i aria-hidden="true" class="icon icoClose"></i>닫기</button>
+</div>
+ 
+
+ 
