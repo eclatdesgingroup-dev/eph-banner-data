@@ -1,0 +1,25 @@
+<!--@css(/han/css/linebanner.css)--> 
+<!--@js(/han/js/linebanner.js)-->
+ 
+ 
+<section class="section LINE1area main_product_slide MainSec8">
+ 
+  <div class="swiperLINE1">
+    <div class="swiper-wrapper"> 
+      
+      <!-- ---------------------------------------------------------------------------------------- --> 
+      
+      <!-- 라인배너 - 이미지/링크 교체영역 --> 
+      <!--@import(/han/html/linebaimg.html)--> 
+      
+      <!-- ---------------------------------------------------------------------------------------- --> 
+      
+    </div>
+
+    <!-- 페이징 -->
+    <div class="swiper-pagination"></div>
+ 
+  </div>
+
+ 
+</section>
