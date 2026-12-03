@@ -1,0 +1,87 @@
+ 
+ 
+.collbasec { position:relative; width:48%; float:left; display:block; margin:0 4% 0 0; }
+.collba_2 ,
+.collba_4 {  margin-right:0; }
+ 
+.collbasec .collbah2 img { width:100%; border-radius:0; }
+
+.wrapper_coll1 ,
+.wrapper_coll2 ,
+.wrapper_coll3 ,
+.wrapper_coll4 {  position:relative; }
+
+.collbasec h3 {  position:relative; font-size:2.0vw; color:#111; font-weight:500;   width:72%; height:100px; line-height:30px;  text-align:left;  margin-top:-80px; padding-top:30px; background:#fff; border-radius:0 0 0 0; }
+.collbasec h3 span {  font-weight:300; font-size:.95vw; line-height:24px;  color:#888; margin-top:15px;   display:block; clear:both;  }
+.collbasec a:hover { text-decoration:none !important;  }
+
+
+
+@media all and (min-width:1px) and (max-width:1480px) {
+.collbasec h3 {  font-size:32px;  }
+.collbasec h3 span {  font-size:14px; }
+}
+@media all and (min-width:2001px) {
+.collbasec h3 {  font-size:42px;  }
+.collbasec h3 span {  font-size:19px; }
+}
+
+
+
+.collbasec .prdList { padding-top:65px !important; margin-top: 0px !important;  }
+.collbasec li.item { margin-bottom:30px; }
+
+.swiperCOLL1,
+.swiperCOLL2,
+.swiperCOLL3,
+.swiperCOLL4 { margin-top: -55px !important;  }
+
+.collbasec .swiper-button-next, .collbasec .swiper-button-prev {
+	top:22px !important; 
+}
+.collbasec .swiper-button-prev {
+	left:auto !important;
+	right:.6% !important;
+    margin-right:55px; 
+}
+.collbasec .swiper-button-prev:after {
+	content:none !important;
+}
+.collbasec .swiper-button-next {
+	right:.6% !important;
+	left:auto !important;
+}
+.collbasec .swiper-button-next:after  {
+	content:none !important;
+}
+
+
+
+
+
+/********************* Mobile *********************/
+@media all and (max-width:767px) {
+	.collbasec { position:relative; width:98%; float:left; display:block; margin:0 2% 0 0; }
+    .collbasec h3 {  font-size:25px;  }
+	.collbasec h3 span {  font-size:12px; letter-spacing:-1px; }
+}
+ 
+/********************* Tablet *********************/
+@media all and (min-width:768px) and (max-width:1024px) {
+ 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
