@@ -1,0 +1,51 @@
+<!--@css(/_d1/css/mrightaside.css)-->
+
+<div class="mrightasidebg d1sidebarbg"></div>
+<!--<aside id="mrightaside" class="mrightaside right d1sidebar" module="Layout_SearchSide">-->
+<aside id="mrightaside" class="mrightaside right d1sidebar">
+    <div class="inner">
+        <div class="htop">
+        	<h3>검색</h3>
+            <a href="javascript:;" class="closebtn"><i class="xi-close"></i></a>
+        </div>
+        <!--<article class="searchwrap" module="Layout_SearchHeader">-->
+        <article class="searchwrap" module="Layout_SearchSide">
+            <!--
+                $search_page = /product/search.html
+                $product_page=/product/detail.html
+                $category_page=/product/list.html
+			-->
+            <fieldset>
+                <legend>검색</legend>
+                {$form.keyword}
+                <a href="javascript:;" class="searchbtn" onclick="{$action_search_submit}"><img src="//ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/design102/breeze_s6/skinImg/icon_search_b.svg" alt="search"></a>
+            </fieldset>
+            <div module="search_hotkeyword" class="hotkeywordwrap">
+                <div class="htop02">
+                	<h4>인기 검색어</h4>
+                </div>
+                <ul class="txtlist">
+                    <li class="{$hot_keyword_name|display:{$hot_keyword_name}}"><a href="{$hot_keyword_search_url}">{$hot_keyword_name}</a></li>
+                    <li class="{$hot_keyword_name|display:{$hot_keyword_name}}"><a href="{$hot_keyword_search_url}">{$hot_keyword_name}</a></li>
+                </ul>
+            </div>
+        </article>        
+        <article class="d1rklistelwrap">
+            <div class="htop02">
+                <h4>최근 검색어</h4>
+                <a href="javascript:;" class="rkclrbtn more">전체삭제</a>
+            </div>            
+            <div class="empty">최근 검색어가 없습니다.</div>
+            <ul class="d1rklistel txtlist"></ul>
+        </article>
+        <article class="recentlyview">
+            <div class="htop02">
+            	<h4>최근 본 상품</h4>
+                <a href="/product/recent_view_product.html" class="more">더보기</a>
+            </div>            
+            <div class="loading"><i class="xi-spinner-1 xi-spin"></i></div>
+            <div class="empty">최근 본 상품이 없습니다.</div>
+            <div class="recentlyviewinner type2"></div>
+        </article>
+    </div>
+</aside>
