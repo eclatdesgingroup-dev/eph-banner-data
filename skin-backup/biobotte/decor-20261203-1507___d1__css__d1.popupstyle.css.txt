@@ -1,0 +1,40 @@
+.d1popupstylebg { display:none; position:fixed; top:0px; right:0px; bottom:0px; left:0px; z-index:100; width:100%; height:100%;
+    background-color:rgba(0,0,0,0.3);
+    filter:progid:DXImageTransform.Microsoft.gradient(startColorstr=#4d000000,endColorstr=#4d000000);
+    -ms-filter:"progid:DXImageTransform.Microsoft.gradient(startColorstr=#4d000000,endColorstr=#4d000000)"; }
+.d1popupstylebg.fullpage { z-index:1001; }
+.d1popupstylebg.selected { display:block; }
+
+
+
+
+/* d1commonpopup */
+.d1commonpopup {}
+.d1commonpopup .d1popupwrap { display:none; overflow:hidden; border-radius:var(--border-radius-box); background:#fff; position:fixed; top:50%; left:50%; z-index:1100; max-width:420px; width:94%; box-shadow:0 0 20px rgba(0,0,0,0.25); -webkit-box-sizing:border-box; -ms-box-sizing:border-box; box-sizing:border-box; -webkit-transform:translate3d(-50%, -50%, 0); -ms-transform:translate3d(-50%, -50%, 0); transform:translate3d(-50%, -50%, 0); }
+.d1commonpopup .d1popupwrap.selected { display:block; }
+.d1commonpopup .d1popupwrap h2 { height:54px; padding:0 20px; border-bottom:1px solid #e8e8e8; position:relative; display:flex; display:-webkit-flex; display:-ms-flex; align-items:center; font-size:18px; font-weight:bold; text-align:left; color:var(--font-color-base); }
+.d1commonpopup .d1popupwrap h2 .closebtn { position:absolute; top:50%; right:20px; z-index:1; transform:translateY(-50%); }
+.d1commonpopup .d1popupwrap > ul { flex-direction:column; display:flex; height:320px; overflow:hidden; overflow-y:auto; }
+.d1commonpopup .d1popupwrap > ul > li { position:relative; padding-left:12px; box-sizing:border-box; }
+
+
+
+/********************* Mobile *********************/
+@media all and (max-width:767px) {
+    
+}
+
+/********************* Mobile / Tablet *********************/
+@media all and (max-width:1024px) {
+    
+}
+
+/********************* Tablet *********************/
+@media all and (min-width:768px) and (max-width:1024px) {
+
+}
+
+/********************* PC *********************/
+@media all and (min-width:1025px) {
+    
+}
