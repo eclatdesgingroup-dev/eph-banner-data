@@ -1,0 +1,18 @@
+<!-- 컬렉션3 - 이미지/텍스트 영역 -->     
+
+			<div class="collbah2 wow fadeInUp">     
+                <a href="#"><img src="/han/images/collba/3.jpg">
+                
+                  <h3>  
+                      
+          		  이유있는 인기상품   <!-- 큰 텍스트 -->
+                      
+         		  <span>
+                      시즌 최고의 베스트셀러 모음전<br>
+            		  시즌 2만장 돌파! 더욱 다양하게 준비 하였습니다.    <!-- 작은 텍스트 --> 
+                  </span>
+                      
+                  </h3>  
+                    
+                </a>
+            </div>
