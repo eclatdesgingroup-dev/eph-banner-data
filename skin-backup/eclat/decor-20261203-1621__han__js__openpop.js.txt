@@ -1,0 +1,65 @@
+ $(document).ready(function(){
+  
+	$(".openpop_close").click(function(){$("#openpop").fadeOut("1000")});
+	$(".openpop_open").click(function(){$("#openpop").fadeIn("2000")});
+    $(".reveal-modal-bg").click(function(){$("#openpop").fadeOut("1000")});
+
+
+});
+
+ 
+$(function () {
+  if ($.cookie('openpop') == undefined) { 
+    setTimeout(function(){$("#openpop").show()}, 3300);
+    $("#openpopckbox").css("display", "block"); 
+  }
+ function setCookie() {
+  $.cookie('noticepop', '1', { expires: 1 });  
+  $("#noticepop").hide("300");
+  }
+ });
+ 
+ 
+ 
+ 
+
+
+
+  
+$(function() {
+	var swiperOPEN = new Swiper('.swiperOPEN', {
+	slidesPerView: "1",
+	loop: true,
+    mousewheel: true,
+	spaceBetween: 0,
+	speed : 400,
+        
+    effect: "flip",
+    grabCursor: true,
+        
+        
+	autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+	},
+    
+    pagination: {
+          el: ".swiper-pagination",
+		  dynamicBullets: false,
+	      clickable : true,
+    },
+   
+	});
+    
+  $(".swiperOPEN").mouseenter(function(){
+    swiperOPEN.autoplay.stop();
+  });
+
+  $(".swiperOPEN").mouseleave(function(){
+    swiperOPEN.autoplay.start();
+  });
+    
+});
+
+
+
