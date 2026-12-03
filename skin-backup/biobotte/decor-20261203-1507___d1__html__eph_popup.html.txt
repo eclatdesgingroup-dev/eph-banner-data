@@ -1,0 +1,170 @@
+<!-- =====================================================================
+  EPH 팝업 (배너 관리 대시보드 연동)
+  - 팝업 목록은 대시보드에서 관리해요. 이 파일은 고치지 않아도 돼요.
+  - PC: 여러 팝업을 나란히 / 모바일: 겹겹이 쌓아 하나씩 (맨 위를 닫으면 다음 팝업)
+  - PC 폭·위치(왼쪽 위/가운데/오른쪽 위)와 모바일 최대 폭은 대시보드 "팝업 크기·위치"에서 몰마다 정해요 (v2)
+  - 팝업 하나에 이미지가 여러 장이면 넘겨보기(자동 넘김 + 점)
+  - "오늘 하루 열지 않기"는 이 브라우저에서 그날 하루 숨겨요.
+  - 데이터를 못 받아오면 아무것도 띄우지 않아요. (쇼핑몰 화면에는 영향 없음)
+  - 되돌리기: 레이아웃 파일에 넣은 불러오기 한 줄을 지우면 끝이에요.
+====================================================================== -->
+<style>
+  #ephPopup { position: fixed; left: 0; top: 0; width: 0; height: 0; z-index: 10050; }
+  #ephPopup * { box-sizing: border-box; }
+  #ephPopup .ep-pc { position: fixed; inset: 10px; display: flex; gap: 12px; align-items: flex-start; align-content: flex-start; justify-content: flex-start; flex-wrap: wrap; overflow: auto; pointer-events: none; }
+  #ephPopup .ep-pc > .ep-box { pointer-events: auto; }
+  #ephPopup .ep-pc.ep-center { justify-content: center; align-content: center; }
+  #ephPopup .ep-pc.ep-right { justify-content: flex-end; }
+  #ephPopup .ep-box { background: #fff; box-shadow: 0 6px 20px rgba(0,0,0,.15); overflow: hidden; }
+  #ephPopup .ep-pc .ep-box { border: 2px solid #c9c9c9; }
+  #ephPopup .ep-pc .ep-box { width: 500px; }
+  #ephPopup .ep-view { position: relative; overflow: hidden; background: #f4f4f4; }
+  #ephPopup .ep-track { display: flex; transition: transform .45s ease; }
+  #ephPopup .ep-slide { flex: 0 0 100%; display: block; }
+  #ephPopup .ep-slide img { width: 100%; display: block; }
+  #ephPopup .ep-dots { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; gap: 6px; }
+  #ephPopup .ep-dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(0,0,0,.25); cursor: pointer; }
+  #ephPopup .ep-dots i.on { background: #333; }
+  #ephPopup .ep-foot { display: flex; border-top: 1px solid #e5e5e5; }
+  #ephPopup .ep-foot button { flex: 1; height: 56px; border: 0; background: #fff; font-size: 15px; color: #222; cursor: pointer; font-family: inherit; }
+  #ephPopup .ep-foot button + button { border-left: 1px solid #e5e5e5; }
+  #ephPopup .ep-mo { position: fixed; inset: 0; background: rgba(0,0,0,.55); display: flex; align-items: center; justify-content: center; padding: 20px; }
+  #ephPopup .ep-stack { position: relative; width: min(88vw, 420px); }
+  #ephPopup .ep-mo .ep-box { position: absolute; left: 0; right: 0; top: 0; border-radius: 4px; transition: transform .25s ease, opacity .25s ease; }
+  #ephPopup .ep-mo .ep-box.ep-top { position: relative; }
+  #ephPopup .ep-mo .ep-foot button { height: 50px; font-size: 14px; white-space: nowrap; }
+</style>
+
+<div id="ephPopup"></div>
+
+<script>
+(function () {
+  // 몰마다 이 주소만 달라요 (eclat / biobotte)
+  var DATA_URL = 'https://eclatdesgingroup-dev.github.io/eph-banner-data/data/biobotte.json';
+  var MOBILE_MAX = 1024;          // 이 폭 이하면 모바일 방식
+  var HIDE_KEY = 'eph_popup_hide_';
+  var AUTO_MS = 4000;
+
+  var log = function (msg) { try { console.log('[EPH 팝업] ' + msg); } catch (e) {} };
+  var root = document.getElementById('ephPopup');
+  if (!root) { log('팝업 자리를 못 찾았어요'); return; }
+  if (window.__ephPopupLoaded) { log('이미 실행됨 (중복 불러오기는 무시)'); return; }
+  window.__ephPopupLoaded = true;
+  // 레이아웃 안쪽 틀의 영향을 받지 않도록 body 바로 아래로 옮겨요
+  try { if (root.parentNode !== document.body && document.body) document.body.appendChild(root); } catch (e) {}
+  log('실행 시작 · 주소 ' + location.pathname + ' · ' + (isMobileNow() ? '모바일' : 'PC') + ' 방식');
+
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function today() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  function hiddenToday(id) { try { return localStorage.getItem(HIDE_KEY + id) === today(); } catch (e) { return false; } }
+  function hideToday(id) { try { localStorage.setItem(HIDE_KEY + id, today()); } catch (e) {} }
+  function isMain() { var p = location.pathname; return p === '/' || p === '' || p === '/index.html'; }
+  function isMobileNow() { return (window.innerWidth || document.documentElement.clientWidth) <= MOBILE_MAX; }
+  function isMobile() { return (window.innerWidth || document.documentElement.clientWidth) <= MOBILE_MAX; }
+
+  function pick(data) {
+    var now = Date.now(), mo = isMobile(), main = isMain();
+    return (data && data.popup || []).filter(function (p) {
+      if (!p || !p.slides || !p.slides.length) return false;
+      if (p.start && Date.parse(p.start) > now) return false;
+      if (p.end && Date.parse(p.end) <= now) return false;
+      var d = p.device || 'all';
+      if (mo && d === 'pc') return false;
+      if (!mo && d === 'mo') return false;
+      if ((p.pages || 'main') === 'main' && !main) return false;
+      return !hiddenToday(p.id);
+    });
+  }
+
+  function boxHtml(p, i) {
+    var slides = p.slides.map(function (s) {
+      var img = '<img src="' + esc(s.img) + '" alt="' + esc(p.title) + '">';
+      return s.link
+        ? '<a class="ep-slide" href="' + esc(s.link) + '" target="' + (s.newWindow ? '_blank' : '_self') + '">' + img + '</a>'
+        : '<span class="ep-slide">' + img + '</span>';
+    }).join('');
+    var dots = p.slides.length > 1 ? '<div class="ep-dots">' + p.slides.map(function (s, k) { return '<i data-k="' + k + '"' + (k ? '' : ' class="on"') + '></i>'; }).join('') + '</div>' : '';
+    return '<div class="ep-box" data-i="' + i + '"><div class="ep-view"><div class="ep-track">' + slides + '</div>' + dots + '</div>' +
+      '<div class="ep-foot"><button type="button" data-act="today">오늘 하루 열지 않기</button><button type="button" data-act="close">닫기</button></div></div>';
+  }
+
+  function startCarousel(box) {
+    var track = box.querySelector('.ep-track'), dots = box.querySelectorAll('.ep-dots i');
+    var n = track ? track.children.length : 0;
+    if (n < 2) return;
+    var cur = 0, timer = null, sx = null;
+    var go = function (k) {
+      cur = (k + n) % n;
+      track.style.transform = 'translateX(' + (-100 * cur) + '%)';
+      for (var j = 0; j < dots.length; j++) dots[j].className = j === cur ? 'on' : '';
+    };
+    var auto = function () { clearInterval(timer); timer = setInterval(function () { go(cur + 1); }, AUTO_MS); };
+    for (var j = 0; j < dots.length; j++) (function (k) { dots[k].onclick = function () { go(k); auto(); }; })(j);
+    box.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener('touchend', function (e) {
+      if (sx === null) return;
+      var dx = e.changedTouches[0].clientX - sx; sx = null;
+      if (Math.abs(dx) > 40) { go(cur + (dx < 0 ? 1 : -1)); auto(); }
+    });
+    auto();
+  }
+
+  var style = { w: 500, pos: 'left', moW: 420 };
+  function applyStyle(st) {
+    if (!st) return;
+    var w = Math.min(600, Math.max(300, Number(st.w) || 500));
+    var mw = Math.min(480, Math.max(280, Number(st.moW) || 420));
+    style = { w: w, pos: st.pos === 'center' || st.pos === 'right' ? st.pos : 'left', moW: mw };
+    var el = document.getElementById('ephPopupStyle');
+    if (!el) { el = document.createElement('style'); el.id = 'ephPopupStyle'; (document.head || document.documentElement).appendChild(el); }
+    el.textContent = 'html body #ephPopup .ep-pc .ep-box{width:' + w + 'px}html body #ephPopup .ep-stack{width:min(88vw,' + mw + 'px)}';
+  }
+  function render(list) {
+    if (!list.length) { root.innerHTML = ''; return; }
+    var mo = isMobile();
+    if (mo) {
+      // 모바일: 첫 번째 팝업이 맨 위, 닫으면 다음 팝업
+      root.innerHTML = '<div class="ep-mo"><div class="ep-stack">' + list.map(boxHtml).reverse().join('') + '</div></div>';
+    } else {
+      root.innerHTML = '<div class="ep-pc' + (style.pos !== 'left' ? ' ep-' + style.pos : '') + '">' + list.map(boxHtml).join('') + '</div>';
+    }
+    var boxes = root.querySelectorAll('.ep-box');
+    for (var i = 0; i < boxes.length; i++) startCarousel(boxes[i]);
+    var restack = function () {
+      if (!mo) return;
+      var left = root.querySelectorAll('.ep-box');
+      if (!left.length) { root.innerHTML = ''; return; }
+      for (var k = 0; k < left.length; k++) {
+        var depth = left.length - 1 - k;              // 0 = 맨 위
+        left[k].className = 'ep-box' + (depth === 0 ? ' ep-top' : '');
+        left[k].style.transform = depth ? 'translateY(' + (depth * 16) + 'px) scale(' + (1 - depth * 0.04) + ')' : '';
+        left[k].style.zIndex = String(10 - depth);
+        left[k].style.opacity = depth > 2 ? '0' : '1';
+      }
+    };
+    restack();
+    root.onclick = function (e) {
+      var btn = e.target.closest ? e.target.closest('[data-act]') : null;
+      if (!btn) return;
+      var box = btn.closest('.ep-box'), p = list[Number(box.getAttribute('data-i'))];
+      if (btn.getAttribute('data-act') === 'today' && p) hideToday(p.id);
+      box.parentNode.removeChild(box);
+      if (!root.querySelector('.ep-box')) root.innerHTML = '';
+      else restack();
+    };
+  }
+
+  var url = DATA_URL + '?t=' + Math.floor(Date.now() / 60000);
+  try {
+    fetch(url, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!data) { log('데이터를 못 받았어요'); return; }
+        var all = (data.popup || []).length, list = pick(data);
+        log('데이터 받음 (' + (data.publishedAt || '') + ') · 등록 ' + all + '개 · 지금 띄울 팝업 ' + list.length + '개' + (isMain() ? '' : ' · 메인이 아닌 페이지'));
+        applyStyle(data.popupStyle);
+        render(list);
+      })
+      .catch(function (e) { log('데이터 받기 실패: ' + (e && e.message)); });
+  } catch (e) {}
+})();
+</script>
