@@ -1,0 +1,21 @@
+<!-- ------- 슬라이드 2 좌측 이미지 --------- -->    
+
+
+
+        
+        <div class="text_best text_best2"> 
+			<a href="#"> <!-- 클릭시 링크 -->
+       			 <h3>  
+                      
+          		 	SUNCARE  <!-- 큰 텍스트 -->
+                      
+         		  <span>
+                     Emberton II  <!-- 작은 텍스트 --> 
+                  </span>  
+                      
+                  </h3>  
+                
+                  <div class="btn">MORE+</div>
+		    </a>  
+      </div>
+        
