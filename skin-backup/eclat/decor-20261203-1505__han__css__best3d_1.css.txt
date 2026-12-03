@@ -1,0 +1,146 @@
+.swiperRECwarp {
+ 	display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: space-between;    margin-top:50px;
+}
+
+
+.swiperREC h3 {  position:relative; font-size:23px; line-height:28px; color:#111; font-weight:600; text-align:left;  padding-top:6%;  }
+.swiperREC h3 span {  font-weight:400; font-size:15px; line-height:22px;  color:#888; margin-top:10px; margin-bottom:15px;  display:block; clear:both;  }
+.swiperREC a:hover { text-decoration:none !important;  }
+ 
+
+/* 상품롤링 */
+.swiperREC { 
+	flex-basis: 65%;
+    width: 65%;
+ 	flex-grow: 1;
+ 	align-content: flex-end; 
+}
+.swiperREC .swiper-button-next, .swiperREC .swiper-button-prev {
+	display:none !important;
+}
+.swiperREC .hanarrL.swiper-button-prev {
+	left:53% !important;
+    margin-left:-40px;
+}
+.swiperREC .hanarrL.swiper-button-prev:after {
+	content:none !important;
+}
+.swiperREC .hanarrR.swiper-button-next {
+	right:0 !important;
+    margin-right:-40px;
+}
+.swiperREC .hanarrR.swiper-button-next:after {
+	content:none !important;
+}
+.swiperREC .swiper-scrollbar {
+	left:35% !important;
+	width:65% !important;
+ 
+}
+ 
+.text_best {
+ 	position:relative;
+	flex-basis: 30%;
+    width: 30%;
+ 	flex-grow: 1;
+    margin-right:3%;
+	z-index: 12;
+	text-align:center;
+    border-radius:12px;
+}
+
+.text_best h3 {  position:relative; font-size:33px; line-height:33px; color:#fff; font-weight:600; text-align:center;  margin-top:46%;  }
+.text_best h3 span {  font-weight:400; font-size:17px; line-height:22px;  color:#eee; margin-top:10px; display:block; clear:both;  }
+.text_best a:hover { text-decoration:none !important;  }
+.text_best .btn { width:70px; height:24px; line-height:24px; font-size:12px; color:#fff; margin:15px auto; background:#aa0000; border-radius:15px;}
+
+
+/** 1번 슬라이드 배경이미지 **/
+ .text_best1  {
+	background:url(/han/images/recom/1.jpg) no-repeat;
+    background-position:center center;
+ 	background-size:cover;  
+}
+
+/** 2번 슬라이드 배경이미지 **/
+ .text_best2  {
+	background:url(/han/images/recom/2.jpg) no-repeat;
+    background-position:center center;
+ 	background-size:cover;  
+}
+
+/** 3번 슬라이드 배경이미지 **/
+ .text_best3  {
+	background:url(/han/images/recom/3.jpg) no-repeat;
+    background-position:center center;
+ 	background-size:cover;  
+}
+
+
+ 
+
+@media all and (min-width:1025px) and (max-width:1479px) {
+.swiperREC { 
+	flex-basis: 60%;
+    width: 60%;
+ 	flex-grow: 1;
+ 	align-content: flex-end; 
+}
+.text_best {
+ 	position:relative;
+	flex-basis: 35%;
+    width: 35%;
+}
+.swiperREC .swiper-scrollbar {
+	left:40% !important;
+	width:60% !important;
+ 
+}
+ 
+}
+
+
+
+
+/********************* Mobile / Tablet *********************/
+@media all and (max-width:1024px) {
+    
+.swiperREC { 
+	flex-basis: 100%;
+    width: 100%;
+    margin-left:0%;
+    overflow:visible !important;
+}
+.ver .swiperREC {
+    margin-right:0%;
+    margin-left:0;
+}  
+.text_best { display:none; }
+
+.swiperREC .hanarrL.swiper-button-prev {
+	left:0% !important;
+    margin-left:0px;
+}
+.ver .hanarrL.swiper-button-prev {
+	left:0% !important;
+    margin-left:0px;
+}
+.swiperREC .hanarrR.swiper-button-next {
+	right:0 !important;
+    margin-right:0px;
+}
+.ver .hanarrR.swiper-button-next {
+	right:0 !important;
+    margin-right:0px;
+}
+.swiperREC .swiper-scrollbar {
+	left:0% !important;
+	width:100% !important;
+ 
+}
+}
+ 
+.MainSec11-1 { margin-bottom:0 !important; }
+.MainSec11-2 { margin-bottom:0 !important; }
+
+ 
