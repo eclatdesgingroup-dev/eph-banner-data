@@ -1,0 +1,73 @@
+/* 슬라이드팝업 - 열기/닫기/쿠키적용  */
+$(document).ready(function() {
+    
+    $('.noticepop_close').click(function() {
+        $('#wrapper_noti').animate({
+            bottom: "-530px"
+        }, 500, 'easeInQuart');
+        
+         $('.noticepop_open').css("opacity", "1");
+ 
+        Cookies.set('wrapper_noti', 'noticlosed')
+    });
+
+    $('.noticepop_open').click(function() {
+        $('#wrapper_noti').delay(300).animate({
+            bottom: "20px"
+        }, 500, 'easeInQuart');
+
+        $('.noticepop_open').css("opacity", "0");
+
+        Cookies.set('wrapper_noti', 'notiopen')
+    });
+ 
+    if (Cookies.get('wrapper_noti') === 'noticlosed') {
+        $('#wrapper_noti').css("bottom", "-530px");
+        $('.noticepop_open').css("display", "block");
+    } else {
+        $('#wrapper_noti').delay(2300).animate({
+            bottom: "20px"
+        }, 500, 'easeInQuart');
+        $('.noticepop_open').css("opacity", "0");
+    }
+    
+});
+
+
+
+
+  
+$(function() {
+	var swiper = new Swiper('.swiperNOTI', {
+	slidesPerView: "1",
+	loop: true,
+    mousewheel: true,
+	spaceBetween: 0,
+	speed : 300,
+
+	autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+	},
+    
+ 
+	  pagination: {
+          el: ".swiper-pagination",
+		  dynamicBullets: false,
+	      clickable : true,
+      },
+   
+	});
+    
+  $(".swiper-wrapper").mouseenter(function(){
+    swiper.autoplay.stop();
+  });
+
+  $(".swiper-wrapper").mouseleave(function(){
+    swiper.autoplay.start();
+  });
+    
+});
+
+
+
