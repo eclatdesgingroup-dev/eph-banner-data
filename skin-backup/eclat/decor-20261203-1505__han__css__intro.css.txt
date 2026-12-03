@@ -1,0 +1,160 @@
+/* 이벤트 롤링 */
+.INTRO {
+    display:block;
+    width:100%;
+}
+
+.INTRO-left {
+	position:absolute;
+    width:430px;
+    height:100%;
+    display:block;
+    top:50%;
+    margin-top:-130px;
+}
+ 
+.INTRO-left h3 {
+	width:100%;
+	font-size:30px; line-height:32px;
+    font-weight:400;
+	color:#777;
+	letter-spacing:-.8px;
+}
+.INTRO-left h2 {
+	margin-top: 10px;
+	width:100%;
+	font-size:42px; line-height:42px;
+	color:#111;
+	letter-spacing:-.8px; 
+}
+.INTRO-left p {
+	margin-top: 10px;
+	font-size:19.5px; line-height:29px;
+	font-weight:500;
+	color:#999;
+}
+ 
+
+.swiperINTRO {
+    margin-left:430px;
+	overflow:hidden;
+}
+ 
+.swiperINTRO .swiper-slide a img {
+    width:100%;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.swiperINTRO .swiper-slide h2 {
+	text-align:center;
+    margin-top:15px;
+    font-size:16px;
+    font-weight:600;
+    color:#111;
+ }
+
+.swiperINTRO .swiper-slide p {
+	text-align:center;
+    font-size:14px;
+    font-weight:300;
+    color:#888;
+    letter-spacing:.5px;
+ }
+
+.swiperINTRO .swiper-button-next, .swiperINTRO .swiper-button-prev {
+   margin-top:-50px;
+   border-radius:50%;
+}
+.swiperINTRO .swiper-button-next:hover, .swiperINTRO .swiper-button-prev:hover {
+ 
+  
+}
+.swiperINTRO .swiper-button-prev {
+    left:430px;
+	margin-left:-30px;
+}
+.swiperINTRO .swiper-button-prev:after {
+	content:none !important;
+}
+.swiperINTRO .swiper-button-next {
+	margin-right:-40px;
+}
+.swiperINTRO .swiper-button-next:after {
+	content:none !important;
+}
+
+ 
+
+
+
+/********************* 1280px이하 pc 및 Mobile / Tablet *********************/ 
+@media all and (max-width:1280px) {
+ 
+    
+.INTRO-left {
+	position:relative;
+    width:100%;
+    height:auto;
+    text-align:center; 
+    top:0;
+    margin-top:0px;
+    margin-bottom:30px;
+}
+     
+.swiperINTRO {
+    margin-left:0px;
+}
+  
+}
+
+
+/********************* 1024-1279 *********************/
+@media all and (min-width:768px) and (max-width:1279px) {
+
+.swiperINTRO .swiper-button-next, .swiperINTRO .swiper-button-prev {
+   top:65%; 
+   margin-top:-50px;
+}    
+.swiperINTRO .swiper-button-prev {
+    left:0px;
+}
+    
+}
+
+
+
+/********************* Mobile / Tablet *********************/
+@media all and (max-width:1024px) {
+.swiperINTRO {
+    overflow:visible;
+}
+.swiperINTRO .swiper-button-prev {
+    display:none;
+}
+.swiperINTRO .swiper-button-next {
+	display:none;
+}
+    
+}
+
+
+
+/********************* Mobile *********************/
+@media all and (max-width:767px) {
+ 
+
+.INTRO-left h3 {
+	font-size:23px; line-height:25px;
+}
+.INTRO-left h2 {
+	font-size:40px; line-height:40px;
+}
+.INTRO-left p {
+	font-size:15px; line-height:22px;
+}
+
+}
+
+
+
