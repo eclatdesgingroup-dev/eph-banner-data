@@ -1,0 +1,22 @@
+[data-d1-fade] { 
+    opacity: 0;
+    transform: translate3d(0, 0, 0); /* 초기 상태 추가 */
+    transition: .7s opacity ease, .7s transform ease;
+}
+
+[data-d1-fade].d1-fade-loaded { 
+    opacity: 1; 
+    transform: translate3d(0, 0, 0); 
+}
+
+[data-d1-fade='up'] { 
+    transform: translate3d(0, 100px, 0); 
+}
+
+[data-d1-fade='left'] { 
+    transform: translate3d(100px, 0, 0); 
+}
+
+[data-d1-fade='right'] { 
+    transform: translate3d(-100px, 0, 0); 
+}
