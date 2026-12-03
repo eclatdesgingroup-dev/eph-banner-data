@@ -1,0 +1,39 @@
+<!--@js(/han/js/noticepop.js)-->
+<!--@css(/han/css/noticepop.css)-->
+
+<div class="MainSec21">
+    
+    
+<div id="wrapper_noti">
+ 
+  <div class="swiperNOTI">
+    <div class="swiper-wrapper"> 
+            
+             <!-- 슬라이드팝업 - 이미지/링크/텍스트 교체영역 --> 
+   			 <!--@import(/han/html/noticepopimg.html)--> 
+            
+    </div>
+
+    <!-- 페이징 -->
+    <div class="swiper-pagination"></div>
+ 
+    <!-- 닫기버튼 --> 
+    <div class="noticepop_close">
+      닫기
+    </div>
+     
+    <div class="closeline"></div>
+ 
+   </div>      
+ </div>
+ 
+        
+
+
+	<!-- 열기버튼 --> 
+    <div class="noticepop_open hangrd_1 pogrd_hov2">
+      <i class="fa fa-exclamation-circle fa-2x" aria-hidden="true"></i> 
+    </div>
+
+    
+</div>
