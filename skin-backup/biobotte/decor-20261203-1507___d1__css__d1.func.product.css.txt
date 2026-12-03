@@ -1,0 +1,88 @@
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1ts > img { visibility:hidden; opacity:0; filter:alpha(opacity=0); -ms-filter:alpha(opacity=0); }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1ts .swiper-pagination { visibility:hidden; opacity:0; filter:alpha(opacity=0); -ms-filter:alpha(opacity=0); width:auto; display:flex; display:-webkit-flex; display:-ms-flex; justify-content:flex-end; gap:4px; left:50%; bottom:15px; right:auto; -webkit-transform:translateX(-50%); -ms-transform:translateX(-50%); transform:translateX(-50%); }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1ts:hover .swiper-pagination { visibility:visible; opacity:1; filter:alpha(opacity=100); -ms-filter:alpha(opacity=100); }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1ts .swiper-pagination .swiper-pagination-bullet { margin:0; width:5px; height:5px; }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1ts .swiper-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active { background-color: var(--font-color-base); }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1ts .asimgwrap { position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; z-index:1; }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1ts .asimgwrap .swiper-slide { overflow:hidden; background:#fff; }
+
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1me > img + img { display:none; }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1me .asimgwrap { position:absolute; top:0; left:0; right:0; bottom:0; width:100%; height:100%; z-index:1; display:flex; display:-webkit-flex; display:-ms-flex; }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1me .asimgwrap > * { flex:1; }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1me .asimgwrap .swiper-slide { background:#fff; }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1me .asimgpagewrap { display:flex; gap:4px; align-items:center; justify-content:center; z-index:2; position:absolute; bottom:15px; left:50%; transform:translateX(-50%); }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1me .asimgpagewrap span { display:block; width:5px; height:5px; border-radius:50%; background-color: var(--font-color-gray); opacity:.2; }
+.d1-product-list.ec-base-product .prdList .ts .thumbnail a.-d1me .asimgpagewrap span.selected { background-color: var(--font-color-base); opacity:1; }
+
+.d1-product-list.ec-base-product .prdList .item .stockitem { display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; }
+.d1-product-list.ec-base-product .prdList .item .stockitem span { color:var(--font-color-base); font-size:11px; }
+.d1-product-list.ec-base-product .prdList .item .stockitem span.soldout { color:var(--font-color-gray); text-decoration: line-through; }
+
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg { }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale { display:none; position:absolute; left:10px; top:10px; z-index:2; align-items:end; background:rgba(55,55,55,0.7); color:#fff; padding:7px; border-radius:var(--border-radius-box); box-shadow:0 0 5px rgba(155,155,155,0.1); }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale.on { display:flex; display:-webkit-flex; display:-ms-flex; }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale:before { font-family:'xeicon' !important; content:"\ea2c"; font-size:14px; margin:0 3px 0 0; }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale[data-type="discounting"]:after { content:"남음"; font-size:12px; line-height:1; margin:0 0 0 2px; }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale span { line-height:1; }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale span.a { display:block; width:9px; text-align:center; font-size:14px; }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale span.a b { font-weight:600; }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale span.b { display:block; text-align:center; font-size:12px; }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale span.b[data-idx="day"] { margin:0 3px 0 1px; }
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale span.b[data-idx="hour"],
+.d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale span.b[data-idx="min"] { margin:0 1px; }
+
+.detailTimesaleInfo {  }
+.detailTimesaleInfo .d1timesalebg .d1timesale { display:none; background:#000; color:#fff; width:100%; gap:0px; height:65px; border-radius:10px; margin-bottom:10px; justify-content:center; align-items:center; padding:0 30px; box-sizing:border-box; }
+.detailTimesaleInfo .d1timesalebg .d1timesale.on { display:flex; }
+.detailTimesaleInfo .d1timesalebg .d1timesale:before { content:"⏰한정프로모션"; font-size:16px; margin:0 10px 0 0; }
+.detailTimesaleInfo .d1timesalebg .d1timesale:after { content:"남음"; font-size:14px; line-height:1; margin:0 0 0 2px; }
+.detailTimesaleInfo .d1timesalebg .d1timesale span { line-height:1; }
+.detailTimesaleInfo .d1timesalebg .d1timesale span.a { display:block; width:18px; text-align:center; font-size:14px; background:#fff; color:#222; border-radius:3px; padding:2px 0; margin:0 1px; box-shadow:inset 0 0 3px rgba(15,15,15,0.75); }
+.detailTimesaleInfo .d1timesalebg .d1timesale span.a b { font-weight:700; }
+.detailTimesaleInfo .d1timesalebg .d1timesale span.b { display:block; text-align:center; font-size:16px; }
+.detailTimesaleInfo .d1timesalebg .d1timesale span.b[data-idx="day"] { margin:0 5px 0 1px; font-size:14px; }
+.detailTimesaleInfo .d1timesalebg .d1timesale span.b[data-idx="hour"] { margin:0 1px; font-size:16px; }
+.detailTimesaleInfo .d1timesalebg .d1timesale span.b[data-idx="min"] { margin:0 1px; font-size:16px; }
+
+.detailTimesaleInfoFloat { position:fixed; z-index:11; bottom:80px; left:50%; transform:translateX(-50%); opacity:0; visibility:hidden; transition:opacity .4s, visibility .4s; }
+.detailTimesaleInfoFloat.on { opacity:1; visibility:visible; }
+.detailTimesaleInfoFloat .d1timesale { display:flex; display:-webkit-flex; display:-ms-flex; align-items:center; height:34px; padding:0 9px 0 7px; background:#000; color:#fff; align-items:center; border-radius:var(--border-radius-box); box-shadow:0 0 5px rgba(155,155,155,0.1); }
+.detailTimesaleInfoFloat .d1timesale:before { content:"⏰타임세일"; font-size:15px; margin:0 3px 0 0; white-space:nowrap; }
+.detailTimesaleInfoFloat .d1timesale:after { content:"남음"; font-size:15px; line-height:1; margin:0 0 0 2px; white-space:nowrap; }
+.detailTimesaleInfoFloat .d1timesale span { line-height:1; }
+.detailTimesaleInfoFloat .d1timesale span.a { display:block; width:10px; text-align:center; font-size:15px; }
+.detailTimesaleInfoFloat .d1timesale span.a b { font-weight:600; }
+.detailTimesaleInfoFloat .d1timesale span.b { display:block; text-align:center; font-size:15px; }
+.detailTimesaleInfoFloat .d1timesale span.b[data-idx="day"] { margin:0 3px 0 1px; }
+.detailTimesaleInfoFloat .d1timesale span.b[data-idx="hour"],
+.detailTimesaleInfoFloat .d1timesale span.b[data-idx="min"] { margin:0 1px; }
+
+
+/********************* Mobile / Tablet *********************/
+@media all and (max-width:1024px) {
+    .d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg { }
+    .d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale.on { left:7px; top:7px; padding:5px; align-items:baseline; }
+    .d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale.on:before { font-size:12px; margin:0 2px 0 0; }
+    .d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale.on:after { display:none; }
+    .d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale.on span.a { width:8px; font-size:12px; }
+    .d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale.on span.b { font-size:10px; }
+    .d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale.on span.b[data-idx="day"] { margin:0 2px 0 1px; }
+    .d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale.on span.b[data-idx="hour"],
+    .d1-product-list.ec-base-product .prdList .thumbnail .d1timesalebg .d1timesale.on span.b[data-idx="min"] { margin:0; }
+    
+    .detailTimesaleInfo { margin:10px; }
+    .detailTimesaleInfo .d1timesalebg .d1timesale { padding:0 20px; height:54px; }
+    .detailTimesaleInfo .d1timesalebg .d1timesale:before { font-size:14px; margin-right:5px; }
+    .detailTimesaleInfo .d1timesalebg .d1timesale:after { font-size:12px; }    
+    .detailTimesaleInfo .d1timesalebg .d1timesale span.a { width:16px; font-size:13px; }
+    .detailTimesaleInfo .d1timesalebg .d1timesale span.b { font-size:13px; }
+    .detailTimesaleInfo .d1timesalebg .d1timesale span.b[data-idx="day"] { margin:0 5px 0 1px; font-size:13px; }
+    .detailTimesaleInfo .d1timesalebg .d1timesale span.b[data-idx="hour"] { margin:0 1px; font-size:13px; }
+    .detailTimesaleInfo .d1timesalebg .d1timesale span.b[data-idx="min"] { margin:0 1px; font-size:13px; }
+    
+    .detailTimesaleInfoFloat .d1timesale:before { font-size:13px; }
+    .detailTimesaleInfoFloat .d1timesale:after { font-size:13px; }
+    .detailTimesaleInfoFloat .d1timesale span.a { width:auto; font-size:13px; }
+    .detailTimesaleInfoFloat .d1timesale span.b { font-size:13px; }
+}
+
