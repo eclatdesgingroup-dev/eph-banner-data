@@ -1,0 +1,226 @@
+<!--@css(/han/css/header.css)-->
+
+      
+    
+    <!-- 로그영역 -->
+    <div class="toparea display_pc_only">
+      <div class="toparea_inner">
+        <div class="toparea_shoppinginfo">
+        </div>
+        <!-- //toparea_shoppinginfo -->
+        
+          
+        <!-- 로그영역 우측 - 회원가입 외 -->
+        <div class="toparea_state"> 
+            <a data-ez-item="join" module="Layout_statelogoff" href="/member/agreement.html">회원가입</a> 
+            <a data-ez-item="login" module="Layout_statelogoff" href="/member/login.html">로그인</a> 
+            <a data-ez-item="modify" module="Layout_stateLogon" href="/member/modify.html">내정보수정</a> 
+            <a data-ez-item="logout" module="Layout_stateLogon" href="{$action_logout}">로그아웃</a> 
+            <a data-ez-item="order" href="/myshop/order/list.html">주문조회</a> 
+            <a data-ez-item="mypage" module="Layout_stateLogon" href="/myshop/index.html">마이페이지</a> 
+            <a data-ez-item="recent" href="/product/recent_view_product.html">최근본상품</a>
+            
+            
+          <!-- 로그영역 우측 - 멀티쇼핑몰 -->
+          <div module="Layout_multishopList">
+            <button type="button" class="toggle">{$current_language} <i aria-hidden="true" class="icon icoArrowBottom"></i></button>
+            <ul module="Layout_multishopListitem">
+              <li class="{$selected_class}"> <a href="//{$shop_domain}/">{$locale_language}</a> </li>
+              <li class="{$selected_class}"> <a href="//{$shop_domain}/">{$locale_language}</a> </li>
+            </ul>
+          </div>
+            
+            
+          <!-- 로그영역 우측 - 게시판 항목
+          <div class="toparea_state_board"> <a data-ez-item="board" href="/board/index.html">고객센터 <i class="fa fa-angle-down  fa-1x"></i></a>
+            <ul module="Layout_BoardInfo">
+              <li><a href="{$link_board_list}">{$board_name}</a></li>
+              <li><a href="{$link_board_list}">{$board_name}</a></li>
+            </ul>
+          </div>
+ 		   -->
+            
+        </div>
+        <!-- //toparea_state --> 
+      </div>
+      <!-- //toparea_inner --> 
+    </div>
+    <!-- //toparea --> 
+    <!-- // 로그영역 --> 
+    
+ 
+ 
+      
+    <!--------------------------------///--------------------------------> 
+    <!--------------------------------///--------------------------------> 
+    <!--------------------------------///--------------------------------> 
+    
+  
+      
+      
+    <!-- 헤더영역 -->
+    <div class="top_head_box">
+      <div class="top_head_box_size"></div>
+
+        
+      <div class="top_head_box_inner">
+        <div class="header_inner1"> 
+          
+          <!-- 상단로고 --> 
+          <!--@import(/han/html/toplogo.html)--> 
+          
+        </div>
+        <!--header_inner1 end--> 
+
+        <!--------------------------------///-------------------------------->
+
+        <div class="header_inner2 display_pc_only"> 
+          
+          
+          <!-- 검색창 -->
+          <div module="Layout_SearchHeader"> 
+            <!--@css(/css/module/layout/searchHeader.css)--> 
+            <!--
+      		 $product_page=/product/detail.html
+  		     $category_page=/product/list.html
+  		    -->
+  		      <fieldset>
+ 		          <div module="search_form">{$form.search_type}</div> 
+  		        <legend>검색</legend>{$form.keyword}<div class="SearchHeader_btn"><img src="/han/images/btn_search.png" alt="검색" onClick="{$action_search_submit}" /></div>
+  		      </fieldset>
+
+    
+              
+              
+            <!----------------///----------------> 
+            
+            <!-- 인기검색어 -->
+            <div class="popular" module="search_hotkeyword"> 
+              
+              <!--@js(/han/js/popular.js)-->
+              
+              <div class="popularh2">인기검색어 </div>
+              <div class="swiperPOPULAR">
+                <div class="swiper-wrapper">
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">1</span> {$hot_keyword_name}</a></li>
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">2</span> {$hot_keyword_name}</a></li>
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">3</span> {$hot_keyword_name}</a></li>
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">4</span> {$hot_keyword_name}</a></li>
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">5</span> {$hot_keyword_name}</a></li>
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">6</span> {$hot_keyword_name}</a></li>
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">7</span> {$hot_keyword_name}</a></li>
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">8</span> {$hot_keyword_name}</a></li>
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">9</span> {$hot_keyword_name}</a></li>
+                  <li class="swiper-slide"><a href="{$hot_keyword_url}"  class="foocolhov2"><span class="hangrd_1">10</span> {$hot_keyword_name}</a></li>
+                </div>
+                
+                <!-- CSS 화살표 -좌 -->
+                <div id="prev_popular" class="swiper-button-prev pogrd_hov"> <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i> </div>
+                
+                <!-- CSS 화살표 -우 -->
+                <div id="next_popular" class="swiper-button-next pogrd_hov"> <i class="fa fa-angle-down fa-2x" aria-hidden="true"></i> </div>
+              </div>
+            </div>
+              
+            
+            <!-- 인기검색어 end --> 
+              
+            <!----------------///----------------> 
+              
+              
+              
+              
+        <!--공지사항게시판 롤링 -->  
+        <div class="topArea_notice"> 
+            
+          <!--@js(/han/js/newsticker.js)--> 
+          <!--@css(/han/css/newsticker.css)-->
+          
+        <div module="board_listpackage_1"> 
+
+          <div class="ticker_h2"><i class="fa fa-info-circle fa-2x foocol" aria-hidden="true"></i></div>
+            
+          <div class="swiperTOPBO" module="board_list_1"> 
+              
+            <div class="swiper-wrapper">
+          	     <!--
+                    $count = 10
+                    $main_list = yes
+                    $subject_cut = 50
+                    $main_list_reply_view = no
+                 -->
+
+              <li class="swiper-slide"><a href="/board/free/read.html{$param_read}">{$subject|cut:30,...}</a></li>
+              <li class="swiper-slide"><a href="/board/free/read.html{$param_read}">{$subject|cut:30,...}</a></li>
+ 
+            </div>
+              
+                <!-- CSS 화살표 -좌 -->
+                <div id="prev_topbo" class="swiper-button-prev pogrd_hov"> <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i> </div>
+                
+                <!-- CSS 화살표 -우 -->
+                <div id="next_topbo" class="swiper-button-next pogrd_hov"> <i class="fa fa-angle-down fa-2x" aria-hidden="true"></i> </div>
+  
+              
+          </div>
+        </div>
+      </div>
+      <!--// 공지사항게시판 롤링 -->
+              
+              
+              
+              
+              
+              
+            <!----------------///----------------> 
+              
+         </div>
+          
+        </div>
+        <!--header_inner2 end--> 
+
+        <!--------------------------------///-------------------------------->
+
+        <div class="header_inner3 display_pc_only"> 
+          
+ 
+
+            
+          <!-- 헤더슬라이드 --> 
+          <!--@import(/han/html/slider_header.html)--> 
+          <!--@css(/han/css/simple_slider_header.css)--> 
+          <!--@js(/han/js/simple_slider_header.js)--> 
+ 
+            
+            
+        </div>
+        <!--header_inner3 end--> 
+        
+      </div>
+      <!-- //top_head_box_inner -->
+      
+        
+      
+      <!-- 모바일용 메뉴 버튼 -->
+      <div class="top_nav display_tabletNmobile"><a href="javascript:;" class="eNavFold"><i aria-hidden="true" class="icon icoNav"></i></a></div>
+        
+      <!-- 모바일용 우측 아이콘 -->   
+      <div class="top_mypage display_tabletNmobile"> 
+          <a href="javascript:;" class="eSearch"><!--@import(/svg/icon-search.html)--></a> 
+          <a href="/order/basket.html" module="Layout_orderBasketcount"><!--@import(/svg/icon-cart.html)--><span class="count {$basket_count_display|display} {$basket_count_display_class}"><span class="{$basket_count_class}">{$basket_count}</span></span></a> 
+      </div>
+      <!-- //top_mypage --> 
+      
+    </div>
+    <!-- //top_head_box --> 
+    <!-- // 헤더영역 --> 
+    
+      
+      
+      
+    <!--------------------------------///--------------------------------> 
+    <!--------------------------------///--------------------------------> 
+    <!--------------------------------///--------------------------------> 
+    
+
+ 
