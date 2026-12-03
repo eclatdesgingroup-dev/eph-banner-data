@@ -1,0 +1,198 @@
+
+#openpop {
+	position: fixed;
+	height: 100%;
+	width: 100%;
+	z-index: 1000;
+	top: 0;
+	left: 0;
+    display:none;
+}
+#openpop .reveal-modal-bg {
+	height: 100%;
+	width: 100%;
+	background:url(/han/images/bg/bg_modal2.png) repeat;
+	z-index: 1001;
+	top: 0;
+	left: 0;
+}
+#openpopror {
+  position:absolute;
+  left:50%;
+  top:50%;
+  margin-left:-300px;
+  margin-top:-300px;
+  width: 600px;
+  height: 600px;
+  z-index:1010;  
+  display:block;
+  border-radius:0%;  
+ 
+}
+
+.swiperOPEN .swiper-slide {
+ 	background-position: center;
+    background-size: cover;
+    width: 600px;
+    height: 600px;
+}
+
+
+
+
+
+/* 페이징 */
+.swiperOPEN .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  text-align: center;
+  line-height: 12px;
+  font-size: 22px;
+  color:#000;
+  opacity: 1;
+  background: #ccc;
+  margin-bottom:20px !important;  
+  z-index:1170;  
+}
+
+ 
+
+
+
+
+/* 다시보기 버튼 */
+.openpop_open {
+    position:fixed;
+    left:15px;
+    bottom:85px;
+    height: 55px;
+    width:55px;
+    z-index:58;  
+    cursor:pointer;
+    border-radius:5px;
+    overflow:hidden;
+    transition: .3s; -webkit-transition: .3s; -moz-transition: .3s;
+  }
+.openpop_open p {
+    position:relative;
+    line-height:15px;
+    padding-top:12px;
+    color:#fff;
+    font-size:11px;
+    text-align:center;
+    letter-spacing:-.5px;
+    font-weight:600;
+    z-index:59;  
+  }
+.openpop_open:hover p { color:#fff; }
+.openpop_open_in {
+    position:absolute;
+    height: 55px;
+    width:55px;
+    top:0px;
+    left:0;
+    z-index:58;  
+  }
+
+/* X 버튼 */
+.openpop_close {
+	position:absolute;
+    top:30px;
+	right:60px;
+    text-align:center;
+	cursor:pointer; 
+    z-index:1011;
+}
+.openpop_close .fa { 
+    position:relative; 
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    background:#f2f2f2;
+    border: 4px solid #343434;
+    font-size:33px !important;
+    color:#343434; 
+    line-height:48px; 
+    z-index:110;
+}
+#openpopckbox {
+	position:absolute;
+	width:50px;
+    height:50px;
+    top:0px;
+	right:0px;
+    border-radius:50px; 
+	cursor:pointer; 
+    z-index:100;
+    color:#fff;
+    font-weight:400;
+    display:none;
+    overflow:hidden;
+    background:#333; 
+    border: 4px solid #333;
+    box-shadow: 0 2px 3px rgba(0,0,0,0.3); 
+}
+#openpop .openpop_close:hover #openpopckbox { width:220px; }
+ 
+/* 오늘 하루 열지 않기*/
+.openpopck {
+	 position: relative;
+     display: inline-block;
+     height: 22px !important;
+     width: 22px !important;
+     cursor: pointer;   
+     margin-top:14px;
+     margin-left:16px;
+     float:left; 
+}
+.openpopck_in { float:left; line-height:50px;  margin-left:6px; font-size:13px; font-weight:700;}
+.openpopck:checked::before {
+     position: absolute;
+     font: 13px/1 'Open Sans', sans-serif;
+     left: 11px;
+     top: 7px;
+     content: '\02143' ;
+     transform: rotate(40deg);
+}
+  
+
+
+
+/********************* Mobile *********************/
+@media all and (max-width:767px) {
+ 
+#openpopror {
+  left:50%;
+  top:50%;
+  margin-left:-200px;
+  margin-top:-200px;
+  width: 400px;
+  height: 400px;
+}
+.openpop_close {
+	position:absolute;
+    top:-40px;
+	right:90px;
+    text-align:center;
+	cursor:pointer; 
+    z-index:1011;
+}
+    
+}
+
+
+/********************* Mobile / Tablet *********************/
+@media all and (max-width:1024px) {
+  
+.openpop_close {
+    top:-35px;
+ 
+}
+.openpop_open {
+   left:5px;
+   bottom:125px;
+}
+    #openpopckbox { width:220px; }
+    
+}
+
