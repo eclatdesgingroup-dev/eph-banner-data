@@ -1,0 +1,74 @@
+<!--@css(/han/css/intro.css)-->
+<!--@js(/han/js/intro.js)-->
+
+
+<section class="section main_product_slide MainSec3">
+    
+    
+<div class="INTRO">
+ 
+    
+      <!-- ---------------------------------------------------------------------------------------- --> 
+      
+    
+  <!--  좌측 제목 텍스트  -->
+  <div class="INTRO-left"> 
+    <div class="INTRO-leftin"> 
+			<h3>
+            <span style="color:#353535;">에페비아 신규 이벤트</span>  <!-- ------- 중간 텍스트 --------- -->
+       		</h3>
+
+			<h2>
+            <span style="color:#5E2589;">NEW </span><span style="color:#bba4ce;">&</span><span style="color:#5E2589;"> HOT</span><br>
+            <span style="color:#5E2589;">PROMOTION</span>	<!-- ------- 큰 텍스트 --------- -->
+       		</h2>
+ 
+            <p>
+            이달의 이벤트도 푸짐하게 준비했어요. <br>
+            따끈따근한 신규 이벤트 놓치지마세요. 	<!-- ------- 작은 텍스트 --------- -->
+            </p>    
+    </div>
+  </div>
+    
+      <!-- ---------------------------------------------------------------------------------------- --> 
+        
+    
+    
+      <!-- ---------------------------------------------------------------------------------------- --> 
+      <!-- ---------------------------------------------------------------------------------------- --> 
+      <!-- ---------------------------------------------------------------------------------------- --> 
+    
+    
+    
+  <div class="swiperINTRO">
+    <div class="swiper-wrapper"> 
+      
+      <!-- ---------------------------------------------------------------------------------------- --> 
+      
+      <!-- 이벤트 - 이미지/링크 교체영역 --> 
+      <!--@import(/han/html/introimg.html)--> 
+      
+      <!-- ---------------------------------------------------------------------------------------- --> 
+      
+    </div>
+    
+    <!-- CSS 화살표 -좌 -->
+    <div class="hanarrL swiper-button-prev">
+      <div class="bar top"></div>
+      <div class="bar middle"></div>
+      <div class="bar bottom"></div>
+     </div>
+    
+    <!-- CSS 화살표 -우 -->
+    <div class="hanarrR swiper-button-next">
+      <div class="bar top"></div>
+      <div class="bar middle"></div>
+      <div class="bar bottom"></div>
+    </div>
+    
+ 
+
+</div>
+</div>
+    
+</section>
