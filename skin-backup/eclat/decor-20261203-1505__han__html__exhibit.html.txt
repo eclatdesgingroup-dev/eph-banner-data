@@ -1,0 +1,55 @@
+<!--@css(/han/css/exhibit.css)-->
+<!--@js(/han/js/exhibit.js)-->
+ 
+
+<section class="section w100p swiperEXHI_bg main_product_slide MainSec10">
+    
+        
+<div class="swiperEXHI_warp guide_contents"> 
+ 
+      
+    <!-- ------- 좌측 텍스트 영역 --------- -->
+
+      
+      <!--@import(/han/html/exhibit_left.html)--> 
+        
+
+    <!-- -------// 좌측 텍스트 영역 --------- -->
+    
+    
+
+ <div module="product_listmain_21" class="ec-base-product swiper-container swiperEXHI">
+            
+		    <!--
+		    $count = 10
+		    $basket_result = /product/add_basket.html
+		    $basket_option = /product/basket_option.html
+		    -->
+            
+			<ul class="swiper-wrapper prdList">
+				<!--@import(/product/list_product_slide.html)-->
+			</ul>
+     
+    <!-- 페이징 -->
+    <div class="swiper-pagination"></div>
+
+    <!-- CSS 화살표 -좌 -->
+    <div class="hanarrL swiper-button-prev">
+      <div class="bar top"></div>
+      <div class="bar middle"></div>
+      <div class="bar bottom"></div>
+     </div>
+    
+    <!-- CSS 화살표 -우 -->
+    <div class="hanarrR swiper-button-next">
+      <div class="bar top"></div>
+      <div class="bar middle"></div>
+      <div class="bar bottom"></div>
+    </div>
+    
+ </div>
+ 
+    
+</div>
+    
+ </section>
