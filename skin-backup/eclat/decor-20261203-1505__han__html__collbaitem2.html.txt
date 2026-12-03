@@ -1,0 +1,36 @@
+<!-- 컬렉션2 - 상품진열 영역 -->     
+  <div class="wrapper_coll2"> 
+      
+ 
+		<div module="product_listmain_13" class="ec-base-product swiper-container swiperCOLL2">
+            
+		    <!--
+		    $count = 10
+		    $basket_result = /product/add_basket.html
+		    $basket_option = /product/basket_option.html
+		    -->
+            
+			<ul class="swiper-wrapper prdList">
+				<!--@import(/product/list_product_slide.html)-->
+			</ul>
+
+
+
+    <!-- CSS 화살표 -좌 -->
+    <div class="hanarrL swiper-button-prev">
+      <div class="bar top"></div>
+      <div class="bar middle"></div>
+      <div class="bar bottom"></div>
+     </div>
+    
+    <!-- CSS 화살표 -우 -->
+    <div class="hanarrR swiper-button-next">
+      <div class="bar top"></div>
+      <div class="bar middle"></div>
+      <div class="bar bottom"></div>
+    </div>
+    
+ </div>    
+      
+      
+  </div>
