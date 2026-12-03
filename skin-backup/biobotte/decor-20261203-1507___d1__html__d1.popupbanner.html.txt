@@ -1,0 +1,70 @@
+<div id="popupbanner01" class="popupbanner" hidden d1-easybanner-module="popupbanner01"data-loop="true" module="custom_moduleedit_pb01">
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+		 - 좌측상단 :: 6단 멀티 팝업 이미지 설정
+
+    ======================================================================================================================-->
+    <div class="bannerwrap swiper-container">
+        <ul class="swiper-wrapper">
+            <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a></li>
+            <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a></li>
+        </ul>
+        <div class="swiper-pagination"></div>
+    </div>
+    <div class="buttonwrap">
+        <!--<a href="javascript:;" class="cc"><input type="checkbox" id="popupbanner01cc"><label for="popupbanner01cc">오늘 하루 열지 않음</label></a>-->
+        <a href="javascript:;" class="cc">오늘 하루 열지 않음</a>
+        <a href="javascript:;" class="closebtn">닫기</a>            
+    </div>
+</div>
+
+<div id="popupbanner02" class="popupbanner" hidden d1-easybanner-module="popupbanner02"data-loop="true" module="custom_moduleedit_pb02">
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+		 - 화면 가운데 :: 멀티 팝업 이미지 설정
+
+    ======================================================================================================================-->
+    <div class="bannerwrap swiper-container">
+        <ul class="swiper-wrapper">
+            <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a></li>
+            <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a></li>
+        </ul>
+        <div class="swiper-scrollbar"></div>
+        <div class="buttonwrap">
+            <!--<a href="javascript:;" class="cc"><input type="checkbox" id="popupbanner02cc"><label for="popupbanner02cc">오늘 하루 열지 않음</label></a>-->
+            <a href="javascript:;" class="cc">오늘 하루 열지 않음</a>
+            <a href="javascript:;" class="closebtn">닫기</a>            
+        </div>
+    </div>
+</div>
+
+<div id="popupbanner03" class="popupbanner" hidden d1-easybanner-module="popupbanner03"data-loop="true" module="custom_moduleedit_pb03">
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+		 - 우측 상단 :: 6단 멀티 팝업 이미지 설정
+
+    ======================================================================================================================-->
+    <div class="inner -flex">
+        <div class="bannerwrap swiper-container">
+            <ul class="swiper-wrapper">
+                <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a></li>
+                <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a></li>
+            </ul>
+        </div>
+        <div class="swiper-pagination"></div>
+    </div>
+    <div class="buttonwrap">
+        <!--<a href="javascript:;" class="cc"><input type="checkbox" id="popupbanner03cc"><label for="popupbanner03cc">오늘 하루 열지 않음</label></a>-->
+        <a href="javascript:;" class="cc">오늘 하루 열지 않음</a>
+        <a href="javascript:;" class="closebtn">닫기</a>            
+    </div>
+</div>
