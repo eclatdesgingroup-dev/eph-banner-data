@@ -1,0 +1,80 @@
+
+
+/* 브랜드 롤링 */
+.swiperQUICKwarp {
+
+}    
+.swiperQUICK {
+    overflow:hidden;
+    padding-bottom:50px;
+}
+.swiperQUICK li.swiper-slide {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size:0;
+}
+.swiperQUICK li img {
+   border-radius:50%; 
+}
+.swiperQUICK li .title {
+    position: absolute;
+    width: 100%;
+    bottom: -35px;
+    left: 0;
+    text-align: center;
+    font-size: 14px;
+    font-weight:500; 
+    color:#666;
+}
+.swiperQUICK li:hover .title {
+    color:#000;
+}
+.swiperQUICK .swiper-button-next, .swiperQUICK .swiper-button-prev {
+ 	display:none; top:40%;
+}
+.swiperQUICK:hover .swiper-button-next, .swiperQUICK:hover .swiper-button-prev {
+ 	display:block;
+}
+.swiperQUICK .swiper-button-prev {
+	left:-25px !important;
+}
+.swiperQUICK .swiper-button-prev:after {
+	content:none !important;
+}
+.swiperQUICK .swiper-button-next {
+	right:-25px !important;
+}
+.swiperQUICK .swiper-button-next:after  {
+	content:none !important;
+}
+
+
+
+
+/********************* Mobile / Tablet *********************/
+@media all and (max-width:1024px) {
+  
+.swiperQUICK {
+    overflow:visible;
+}
+    
+.swiperQUICKwarp .main_title .main_title_txt01,
+.swiperQUICKwarp .main_title .main_title_txt02 { text-align:center; }
+    
+.swiperQUICK .swiper-button-prev {
+	display:none;
+}
+.swiperQUICK .swiper-button-next {
+	display:none;
+}
+ 
+.swiperQUICK li .title {
+    font-size: 11px; 
+}
+    
+}
+ 
+ 
+
