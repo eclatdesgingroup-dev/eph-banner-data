@@ -1,0 +1,70 @@
+<div class="box">
+    <div class="chk"><input type="checkbox" class="{$product_compare_class} {$product_compare_display|display}" /></div>
+    <div class="thumbnail">
+        <div class="discountratebg"><div class="discountrate"></div></div>
+        <a href="{$link_product_detail}" name="anchorBoxName_{$product_no}">
+            <img src="{$image_medium}" id="{$image_medium_id}" alt="" loading="lazy" width="100%" height="100%">
+            <img src="{$image_small}" alt="" loading="lazy" width="100%" height="100%" class="-hover" />
+            <span module="product_Imagestyle"><span class="prdIcon {$icon_class_name}" style="background-image:url('{$icon_url}');"></span></span>
+        </a>
+        <div class="d1timesalebg"><div class="d1timesale"></div></div>
+        <div class="optionwrap">
+            <ul class="-flex">
+                <li class="optionwish {$list_wish_icon|display}">{$list_wish_icon}</li>
+                <li class="optioncart {$basket_icon|display}">{$basket_icon}</li>
+                <li class="optionzoom {$zoom_icon|display}">{$zoom_icon}</li>
+                <li class="optionpreview {$option_preview_icon|display}">{$option_preview_icon}</li>
+                <li class="optionlike {$disp_likeprd_class}"><button type="button">{$disp_likeprd_icon}<strong>{$disp_likeprd_count}</strong></button></li>
+            </ul>
+        </div>
+    </div>
+    <div class="description">
+        <div class="colors {$colorchip_display|display}">
+            <div class="color" module="product_Colorchip">
+                <span class="chips" style="background-color:{$color};" {$color_image}></span>
+                <span class="chips" style="background-color:{$color};" {$color_image}></span>
+            </div>
+        </div>
+        <div class="name"><a href="{$link_product_detail}" class="{$product_name_display|display}"><span class="title {$product_name_title_display|display}">{$product_name_title} :</span> {$product_name}</a></div>
+        <span class="rental {$rental_icon|display}">월 {$rental_maximum_price|numberformat}원 / {$rental_maximum_term}개월</span>
+        <ul module="product_ListItem" class="spec">
+            <li class="{$item_display|display}" rel="{$item_title|striptag}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+            <li class="{$item_display|display}" rel="{$item_title|striptag}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+        </ul>        
+        <div class="exclusive {$exclusive_purchase_olny|display}">단독구매상품</div>
+        <div class="icon">{$soldout_icon} {$stock_icon} {$recommend_icon} {$new_icon} {$product_icons} {$today_arrival_icon} {$pickup_icon} {$benefit_icons}</div>
+        <div style="display:none;" class="d1salepricedata">{$product_promotion_date}</div>
+        <div style="display:none;" class="d1timesaledata">
+            <span class="start">{$product_promotion_start_date}</span>
+            <span class="end">{$product_promotion_end_date}</span>
+            <span class="tot">{$product_promotion_date}</span>
+        </div>
+        <div style="display:none;" class="d1discountdata">
+            <span class="price1">{$product_custom}</span>
+            <span class="price2">{$product_price}</span>
+            <span class="price3">{$prd_price_sale}</span>
+        </div>        
+        <div style="display:none;" class="d1addimgdata">
+            <div class="addimgitem {$add_image_src1|display}">{$add_image_src1}</div>
+            <div class="addimgitem {$add_image_src2|display}">{$add_image_src2}</div>
+            <div class="addimgitem {$add_image_src3|display}">{$add_image_src3}</div>
+            <div class="addimgitem {$add_image_src4|display}">{$add_image_src4}</div>
+            <div class="addimgitem {$add_image_src5|display}">{$add_image_src5}</div>
+            <div class="addimgitem {$add_image_src6|display}">{$add_image_src6}</div>
+            <div class="addimgitem {$add_image_src7|display}">{$add_image_src7}</div>
+            <div class="addimgitem {$add_image_src8|display}">{$add_image_src8}</div>
+            <div class="addimgitem {$add_image_src9|display}">{$add_image_src9}</div>
+            <div class="addimgitem {$add_image_src10|display}">{$add_image_src10}</div>
+            <div class="addimgitem {$add_image_src11|display}">{$add_image_src11}</div>
+            <div class="addimgitem {$add_image_src12|display}">{$add_image_src12}</div>
+            <div class="addimgitem {$add_image_src13|display}">{$add_image_src13}</div>
+            <div class="addimgitem {$add_image_src14|display}">{$add_image_src14}</div>
+            <div class="addimgitem {$add_image_src15|display}">{$add_image_src15}</div>
+            <div class="addimgitem {$add_image_src16|display}">{$add_image_src16}</div>
+            <div class="addimgitem {$add_image_src17|display}">{$add_image_src17}</div>
+            <div class="addimgitem {$add_image_src18|display}">{$add_image_src18}</div>
+            <div class="addimgitem {$add_image_src19|display}">{$add_image_src19}</div>
+            <div class="addimgitem {$add_image_src20|display}">{$add_image_src20}</div>
+        </div>
+    </div>
+</div>
