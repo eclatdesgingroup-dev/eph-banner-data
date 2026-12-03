@@ -1,0 +1,8 @@
+<!-- 상단로고 PC --> 
+<h1 module="Layout_LogoTop" class="toplogo display_pc_only"> <a href="/index.html"><img src="{$logo}" alt="{$mall_name}" /></a></h1>
+         
+
+<!-- 상단로고 모바일 --> 
+<h2 class="toplogoM display_tabletNmobile"> <a href="/index.html"><img src="/web/upload/category/editor/2025/02/21/fccc8c6e3efc05ed8bae99122d7e3c09.png" alt="{$mall_name}" /></a></h2>
+
+
