@@ -1,0 +1,426 @@
+<!--@layout(/layout/basic/main.html)-->
+
+<!--=======================================================================================================================
+=
+=    • 본 디자인은 디자인102 에서 제작되었습니다.
+=    • 당사와의 협의 없이 [수정/가공] 등의 행위 후 제3자에게 재판매를 하는 행위는 저작권법에 의해 처벌받을 수 있습니다.
+=    • 제휴문의 : help@design102.co.kr
+=    • 고객센터 : 1800-6102
+=    • 홈페이지 : https://design102.co.kr
+=
+=========================================================================================================================-->
+
+<style>[d1-easybanner-module][hidden] { display:none !important; }</style><script type="text/javascript">var rnd = Date.now();var easybannercode = '<script id="d1-banner-script" src="https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/appfiles/0QfTYcRhOyTaPhxFF6UPbE/ce83059079b2833020539a619c6a003e.js?v='+ rnd +'_do"><\/script>';var easybannerelem = document.querySelector('#d1-banner-script');if (!easybannerelem) { document.write(easybannercode) };</script>
+<div d1-easybanner-module="OctoberPromotion" hidden>
+    <ul>
+        <li d1-easybanner-clone>
+            <a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a>
+        </li>
+        <li d1-easybanner-clone>
+            <a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a>
+        </li>
+    </ul>
+</div>
+
+<!-- EPH 배너 관리 대시보드 연결 (되돌리기: 아래 한 줄만 지우면 기존 이지배너로 돌아가요) -->
+<!--@import(/_d1/html/eph_mainslide.html)-->
+<article class="mainslide mainSection2 swiper-container-wrap" module="custom_moduleedit_1">
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+		 - 메인 슬라이드 이미지 설정 :: PC
+		 - 메인 슬라이드 이미지 설정 :: TABLET / MOBILE
+
+    ======================================================================================================================-->
+    <div class="D1W bannerwrap swiper-container swiper-lazy-init" data-lazy="false" data-loop="true" data-autoplay="true" data-effect="slide" data-delay="4000" data-autoHeight="true" hidden d1-easybanner-module="mainslide_pc">
+        <ul class="swiper-wrapper">
+            <li d1-easybanner-clone class="swiper-slide"><a href="{$d1-href}" target="{$d1-target}" class="link">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+            <li d1-easybanner-clone class="swiper-slide"><a href="{$d1-href}" target="{$d1-target}" class="link">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+        </ul>
+        <div class="swiper-button-prev -hmos -sl -ahide"></div>
+        <div class="swiper-button-next -hmos -sl -ahide"></div>
+        <div class="swiper-pagination" data-type="rbar"></div>
+    </div>
+    
+    <div class="D1TMB bannerwrap swiper-container swiper-lazy-init" data-lazy="false" data-loop="true" data-autoplay="true" data-effect="slide" data-delay="4000" data-autoHeight="true" hidden d1-easybanner-module="mainslide_mobile">
+        <ul class="swiper-wrapper">
+            <li d1-easybanner-clone class="swiper-slide"><a href="{$d1-href}" target="{$d1-target}" class="link">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+            <li d1-easybanner-clone class="swiper-slide"><a href="{$d1-href}" target="{$d1-target}" class="link">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+        </ul>
+        <div class="swiper-pagination" data-type="rbar"></div>
+    </div>
+</article>
+
+
+<div d1-easybanner-module="260930B5OiltoFoamCleanserRollingBanner" hidden>
+    <ul>
+        <li d1-easybanner-clone>
+            <a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a>
+        </li>
+        <li d1-easybanner-clone>
+            <a href="{$d1-href}" target="{$d1-target}">{$d1-data}</a>
+        </li>
+    </ul>
+</div>
+
+<article data-d1-fade="up" class="mainscrollbanner mainSection" module="custom_moduleedit_6" hidden d1-easybanner-module="mainbanner001">
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+		 - 메인페이지 브랜드 소개 영역
+
+    ======================================================================================================================-->
+    <div class="-frame">
+        <div class="swiper-container-wrap">
+            <div class="bannerwrap swiper-container swiper-lazy-init" data-loop="false" data-centerInsufficientSlides="true" data-effect="slide" data-spaceBetween="60" data-useBreakPoint="true" data-fill="row" data-caros="4.5" data-carom="6" data-carol="8" data-autoplay="false" data-navPosOuter="true"  data-caros-spaceBetween="10">
+                <ul class="swiper-wrapper">
+                    <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<article class="textwrap">{$d1-title}</article></a></li>
+                    <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<article class="textwrap">{$d1-title}</article></a></li>
+                </ul>
+                <div class="swiper-pagination" data-type="rbar"></div>
+            </div>
+        </div>
+    </div>
+</article>
+
+
+<article data-d1-fade="up" module="product_listmain_1" class="ec-base-product d1-product-list mainSection2 -frame">
+    <!--
+        $count = 6
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        $moreview = yes
+        $cache = no
+    -->
+    <div class="mainTitle">
+        <h2 class="text" style="display: {$category_title_text_display};">{$category_title_text}</h2>
+        <h2 style="display: {$category_title_img_display};"><img src="{$category_title_img}" alt="{$category_title_text}" /></h2>
+    </div>
+    <ul class="prdList grid3">
+        <li class="item ts"><!--@import(/_d1/html/commonProduct.html)--></li>
+        <li class="item ts"><!--@import(/_d1/html/commonProduct.html)--></li>
+    </ul>
+    <div module="product_listmore_1" class="more mainSection">
+        <a href="javascript:;" onclick="{$more_action}; updateProductList(this);" class="btnMore"><span>더보기</span></a>
+    </div>
+</article>
+
+
+
+
+<article data-d1-fade="up" class="mainbanner002 mainSection D1W" module="custom_moduleedit_3" hidden d1-easybanner-module="mainbanner002_pc">
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+		 - 메인페이지 브랜드 소개 영역
+
+    ======================================================================================================================-->
+    <div class="-frame">
+        <div class="swiper-container-wrap">
+            <div class="bannerwrap swiper-container swiper-lazy-init" data-loop="true" data-spaceBetween="0" data-effect="fade" data-autoplay="true" data-speed="500">
+                <ul class="swiper-wrapper">
+                    <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+                    <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+                </ul>
+                <div class="swiper-pagination" data-type="rbar"></div>
+            </div>
+        </div>
+    </div>
+</article>
+
+
+
+<article data-d1-fade="up" class="mainbanner002 mainSection D1TMB" module="custom_moduleedit_3" hidden d1-easybanner-module="mainbanner002_mobile">
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+		 - 메인페이지 브랜드 소개 영역
+
+    ======================================================================================================================-->
+    <div class="-frame">
+        <div class="swiper-container-wrap">
+            <div class="bannerwrap swiper-container swiper-lazy-init" data-loop="true" data-spaceBetween="20" data-autoHeight="true" data-effect="slide" data-autoplay="true" data-speed="1500" data-navPosOuter="true">
+                <ul class="swiper-wrapper">
+                    <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+                    <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+                </ul>
+                <div class="swiper-pagination" data-type="rbar"></div>
+            </div>
+        </div>
+    </div>
+</article>
+
+
+<style>[d1-easybanner-module][hidden] { display:none !important; }</style><script type="text/javascript">var rnd = Date.now();var easybannercode = '<script id="d1-banner-script" src="https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/appfiles/0QfTYcRhOyTaPhxFF6UPbE/91c3aaf593fb6d44769f124a0c317ca0.js?v='+ rnd +'_do"><\/script>';var easybannerelem = document.querySelector('#d1-banner-script');if (!easybannerelem) { document.write(easybannercode) };</script>
+
+
+<article data-d1-fade="up" class="mainbwp001 mainSection" module="custom_moduleedit_5">
+    <div class="-frame">        
+        <div class="swiper-container-wrap">
+            <div class="swiper-container swiper-lazy-init" data-loop="false" data-slidesPerView="auto" data-spaceBetween="0" data-autoplay="true" data-navPosOuter="true" data-delay="4000">
+                <div class="mainTitle"><h2>시술 목적별</h2></div>
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" module="product_listmain_4">
+                        <div class="bannerwrap d1-banner-wrap" data-cols="1" hidden d1-easybanner-module="maintabbn001">
+                            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}"><div class="imgwrap">{$d1-data}</div><div class="textwrap">{$d1-title}</div></a></div>
+                            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}"><div class="imgwrap">{$d1-data}</div><div class="textwrap">{$d1-title}</div></a></div>
+                        </div>
+                        <div class="productwrap ec-base-product d1-product-list">
+                            <!--
+                                $count = 4
+                                $basket_result = /product/add_basket.html
+                                $basket_option = /product/basket_option.html
+                                $moreview = no
+                                $cache = no
+                            -->
+                            <ul class="prdList grid1">
+                                <li class="item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                                <li class="item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                            </ul>
+                        </div>                        
+                    </div>
+                    <div class="swiper-slide" module="product_listmain_5">
+                        <div class="bannerwrap d1-banner-wrap" data-cols="1" hidden d1-easybanner-module="maintabbn002">
+                            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}"><div class="imgwrap">{$d1-data}</div><div class="textwrap">{$d1-title}</div></a></div>
+                            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}"><div class="imgwrap">{$d1-data}</div><div class="textwrap">{$d1-title}</div></a></div>
+                        </div>
+                        <div class="productwrap ec-base-product d1-product-list">
+                            <!--
+                                $count = 4
+                                $basket_result = /product/add_basket.html
+                                $basket_option = /product/basket_option.html
+                                $moreview = no
+                                $cache = no
+                            -->
+                            <ul class="prdList grid1">
+                                <li class="item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                                <li class="item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                            </ul>
+                        </div>                        
+                    </div>
+                    <div class="swiper-slide" module="product_listmain_6">
+                        <div class="bannerwrap d1-banner-wrap" data-cols="1" hidden d1-easybanner-module="maintabbn003">
+                            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}"><div class="imgwrap">{$d1-data}</div><div class="textwrap">{$d1-title}</div></a></div>
+                            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}"><div class="imgwrap">{$d1-data}</div><div class="textwrap">{$d1-title}</div></a></div>
+                        </div>
+                        <div class="productwrap ec-base-product d1-product-list">
+                            <!--
+                                $count = 4
+                                $basket_result = /product/add_basket.html
+                                $basket_option = /product/basket_option.html
+                                $moreview = no
+                                $cache = no
+                            -->
+                            <ul class="prdList grid1">
+                                <li class="item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                                <li class="item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                            </ul>
+                        </div>                        
+                    </div>
+                     <div class="swiper-slide" module="product_listmain_7">
+                        <div class="bannerwrap d1-banner-wrap" data-cols="1" hidden d1-easybanner-module="maintabbn004">
+                            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}"><div class="imgwrap">{$d1-data}</div><div class="textwrap">{$d1-title}</div></a></div>
+                            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}"><div class="imgwrap">{$d1-data}</div><div class="textwrap">{$d1-title}</div></a></div>
+                        </div>
+                        <div class="productwrap ec-base-product d1-product-list">
+                            <!--
+                                $count = 4
+                                $basket_result = /product/add_basket.html
+                                $basket_option = /product/basket_option.html
+                                $moreview = no
+                                $cache = no
+                            -->
+                            <ul class="prdList grid1">
+                                <li class="item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                                <li class="item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                            </ul>
+                        </div>                        
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="swiper-button-prev -hmos D1W -ahide"></div>
+            <div class="swiper-button-next -hmos D1W -ahide"></div>
+        </div>
+    </div>
+</article>
+
+
+
+<article data-d1-fade="up" d1-easybanner-module="shortsbanner001" hidden class="shortsbanner mainSection" id="shortsbanner001">
+    <div class="swiper-container-wrap">
+        <div class="-frame">
+            <div class="mainTitle"><img src="//ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/design102/breeze_s6/skinImg/icon_youtube_shorts_256.png" alt=""><h2>SHORTS VIDEO</h2></div>
+        </div>
+        <div class="bannerwrap swiper-container swiper-lazy-init" data-autoplay="false" data-centeredSlides="true" data-slidesPerView="3.5" data-autoHeight="true" data-spaceBetween="40" data-navPosOuter="true" data-useBreakPoint="true" data-caros="1.2" data-carom="1.8" data-carol="3.5" data-caros-spaceBetween="20" data-carom-spaceBetween="30" data-carol-spaceBetween="40">
+            <div class="swiper-wrapper">
+                <div d1-easybanner-clone class="swiper-slide"><a href="javascript:;" data-product-param="{$d1-href}" target="{$d1-target}" class="link">{$d1-data}<div class="textwrap">{$d1-title}</div></a></div>
+                <div d1-easybanner-clone class="swiper-slide"><a href="javascript:;" data-product-param="{$d1-href}" target="{$d1-target}" class="link">{$d1-data}<div class="textwrap">{$d1-title}</div></a></div>
+            </div>
+            <div class="swiper-button-prev -hmos -sl -ahide -white"></div>
+            <div class="swiper-button-next -hmos -sl -ahide -white"></div>
+            <div class="swiper-pagination -white" data-type="rbar"></div>
+        </div>
+    </div>
+</article>
+
+
+
+<article data-d1-fade="up" module="product_listmain_2" class="ec-base-product d1-product-list mainSection2 -frame">
+    <!--
+        $count = 12
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        $moreview = yes
+        $cache = no
+    -->
+    <div class="mainTitle">
+        <h2 class="text" style="display: {$category_title_text_display};">{$category_title_text}</h2>
+        <h2 style="display: {$category_title_img_display};"><img src="{$category_title_img}" alt="{$category_title_text}" /></h2>
+    </div>
+    <ul class="prdList grid4">
+        <li class="item ts"><!--@import(/_d1/html/commonProduct.html)--></li>
+        <li class="item ts"><!--@import(/_d1/html/commonProduct.html)--></li>
+    </ul>
+    <div module="product_listmore_2" class="more mainSection">
+        <a href="javascript:;" onclick="{$more_action}; updateProductList(this);" class="btnMore"><span>더보기</span></a>
+    </div>
+</article>
+
+
+
+<article data-d1-fade="up" class="brandstory mainSection" d1-easybanner-module="brandstory" hidden>    
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+		 - 메인페이지 브랜드스토리 영역 설정
+
+    ======================================================================================================================-->
+    <div class="-frame">
+        <div class="inner">
+            <div d1-easybanner-clone class="yt"><a href="javascript:;" data-product-param="{$d1-href}" target="{$d1-target}" class="link">{$d1-data}<div class="textwrap">{$d1-title}</div></a></div>
+            <div d1-easybanner-clone class="desc"><div class="box">{$d1-title}</div><a href="{$d1-href}" target="{$d1-target}" class="more">브랜드 스토리</a></div>
+        </div>
+    </div>
+</article>
+
+
+
+<article data-d1-fade="up" class="mainbanner003 mainSection" module="custom_moduleedit_4" hidden d1-easybanner-module="mainbanner003">
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+		 - 메인페이지 2단 슬라이드 배너 이미지 설정
+
+    ======================================================================================================================-->
+    <div class="-frame">
+        <div class="swiper-container-wrap">
+            <div class="bannerwrap swiper-container swiper-lazy-init" data-loop="true" data-effect="slide" data-spaceBetween="20" data-useBreakPoint="true" data-fill="row" data-caros="1" data-carom="1" data-carol="2" data-autoplay="true" data-navPosOuter="true">
+                <ul class="swiper-wrapper">
+                    <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+                    <li class="swiper-slide" d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<div class="textwrap">{$d1-title}</div></a></li>
+                </ul>
+                <div class="swiper-pagination" data-type="rbar"></div>
+            </div>
+        </div>
+    </div>
+</article>
+
+
+<article data-d1-fade="up" id="mainTimesale" module="product_listmain_3" class="ec-base-product d1-product-list mainSection mainTimesale">
+    <!--
+        $count = 20
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        ※ MAX-ITEM :200
+        $moreview = no
+        $cache = yes
+    -->
+    <div class="-frame">
+        <div class="mainTitle">
+            <h2 class="text">{$category_title_text}</h2>
+        </div>
+        <div class="swiper-container-wrap">
+            <div class="swiper-container swiper-lazy-init" data-loop="true" data-slidesPerView="3" data-useBreakPoint="true" data-autoHeight="true" data-spaceBetween="20" data-carol="3" data-navPosOuter="true">
+                <ul class="swiper-wrapper prdList grid3">
+                    <li class="swiper-slide item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                    <li class="swiper-slide item"><!--@import(/_d1/html/commonProduct.html)--></li>
+                </ul>
+                <div class="swiper-pagination" data-type="rbar"></div>
+            </div>            
+            <div class="swiper-button-prev -hmos -sl -ahide -hout D1W"></div>
+            <div class="swiper-button-next -hmos -sl -ahide -hout D1W"></div>
+        </div>
+    </div>
+</article>
+
+
+
+<article data-d1-fade="up" module="board_list_4" class="d1-photoreview-list-wrap mainSection">
+    <div class="-frame">
+        <div class="mainTitle">
+            <h2>PHOTO REVIEW</h2>
+            <p>소중한 구매후기 감사드립니다</p>
+        </div>
+        <div class="swiper-container-wrap">
+            <div class="d1-photoreview-list swiper-container swiper-lazy-init" data-type="mgallery" data-loop="false" data-slidesPerView="4" data-spaceBetween="20" data-useBreakPoint="true" data-navPosOuter="true">
+                <!--
+                    $count = 20
+                    $login_page_url = /member/login.html
+                    $deny_access_url = /index.html
+                    $main_list_reply_view = no
+                -->
+                <ul class="data swiper-wrapper grid4">
+                    <li class="swiper-slide item" data-idx="{$idx}" data-board-no="{$board_no}" data-param-read="{$param_read}" data-param-product="{$param_product}" data-param-product-image-src="{$product_img_src}" data-product-name="{$product_name}" data-comment-count="{$comment_count}"></li>
+                    <li class="swiper-slide item" data-idx="{$idx}" data-board-no="{$board_no}" data-param-read="{$param_read}" data-param-product="{$param_product}" data-param-product-image-src="{$product_img_src}" data-product-name="{$product_name}" data-comment-count="{$comment_count}"></li>
+                </ul>
+                <div class="swiper-pagination" data-type="rbar"></div>
+            </div>
+            <div class="swiper-button-prev -hmos -sl -ahide -hout D1W"></div>
+            <div class="swiper-button-next -hmos -sl -ahide -hout D1W"></div>
+        </div>
+    </div>
+</article>
+
+
+
+<article data-d1-fade="up" class="footertextbanner mainSection" module="custom_moduleedit_6" hidden d1-easybanner-module="footertextbanner">
+    <!--======================================================================================================================
+
+		본 디자인은 배너 이미지 교체 시 HTML의 지식을 모르셔도 쉽게 변경하실 수 있도록 이지배너 앱으로 연동해드리고 있습니다.
+		배너 이미지 교체 및 링크 설정들은 "이지배너" 앱에서 교체하시기 바랍니다.
+		 - 쇼핑몰관리자 > 좌측 앱 > 이지배너 관리하기
+         - 하단 4단 배너 텍스트 설정
+
+    ======================================================================================================================-->
+    <div class="-frame">
+        <div class="bannerwrap d1-banner-wrap3" data-cols="4">
+            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<div class="textwrap">{$d1-title}</div></a></div>
+            <div d1-easybanner-clone><a href="{$d1-href}" target="{$d1-target}">{$d1-data}<div class="textwrap">{$d1-title}</div></a></div>
+        </div>
+    </div>
+</article>
+
+
+<article data-d1-fade="up" class="d1instagramwrap mainSection2">
+    <div class="mainTitle">
+        <h2><img src="//ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/design102/breeze_s6/skinImg/icon_main_instagram.png">INSTAGRAM</h2>
+        <p client="instagram_username"></p>
+    </div>
+    <div class="d1instagramfeed" module="custom_moduleedit_7" data-carol="8" data-carom="6" data-caros="4" data-loop="true" data-roundLengths="false" data-delay="4000" data-rows="1" data-spaceBetween="0"></div>
+</article>
+
+
+<!--@define(cmc_log)-->
