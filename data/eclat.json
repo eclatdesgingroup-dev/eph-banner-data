@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-11T18:12:57+09:00",
+  "publishedAt": "2026-12-11T18:13:41+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -266,5 +266,26 @@
       "device": "all"
     }
   ],
-  "popup": []
+  "popup": [
+    {
+      "id": "b261211181329210",
+      "title": "에끌라뒤땅-사업자몰-겨울-팝업",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261211/2fb1529023277638535eee027ce7f35c.jpg",
+      "mo": "",
+      "link": "",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "",
+      "device": "all",
+      "pages": "main",
+      "slides": [
+        {
+          "img": "https://ephebia.com/web/upload/NNEditor/20261211/2fb1529023277638535eee027ce7f35c.jpg",
+          "link": "",
+          "newWindow": false
+        }
+      ]
+    }
+  ]
 }
