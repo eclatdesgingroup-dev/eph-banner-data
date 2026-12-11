@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-01T19:32:47+09:00",
+  "publishedAt": "2026-12-11T18:11:54+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -247,6 +247,18 @@
       "pc": "https://ephebia.com/web/upload/category/editor/2026/251230_biobotte_open.jpg",
       "mo": "",
       "link": "https://biobottepro.com/",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b261211181117948",
+      "title": "에끌라뒤땅-사업자몰-겨울-롤링배너_PC",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261211/bdc312c9570d047b69e91687b67585bc.jpg",
+      "mo": "",
+      "link": "https://ephebia.com/product/list.html?cate_no=62",
       "newWindow": false,
       "start": "",
       "end": "",
