@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T16:02:17+09:00",
+  "publishedAt": "2026-12-31T16:03:26+09:00",
   "mall": "biobotte",
   "version": 2,
   "ratio": {
@@ -230,5 +230,26 @@
       "device": "all"
     }
   ],
-  "popup": []
+  "popup": [
+    {
+      "id": "b261231160314865",
+      "title": "261231_크림3종_팝업",
+      "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261231/54d5b749b76a9226c03c854ee93f6f0c.png",
+      "mo": "",
+      "link": "",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all",
+      "pages": "main",
+      "slides": [
+        {
+          "img": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261231/54d5b749b76a9226c03c854ee93f6f0c.png",
+          "link": "",
+          "newWindow": false
+        }
+      ]
+    }
+  ]
 }
