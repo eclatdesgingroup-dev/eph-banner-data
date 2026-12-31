@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T14:14:12+09:00",
+  "publishedAt": "2026-12-31T14:15:24+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -362,31 +362,5 @@
       "device": "all"
     }
   ],
-  "popup": [
-    {
-      "id": "b261231141255685",
-      "title": "KakaoTalk_20261229_170953765",
-      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/8a94c2e3c0961a5e9b6d57b5f9343840.png",
-      "mo": "",
-      "link": "",
-      "newWindow": false,
-      "start": "",
-      "end": "",
-      "text": "",
-      "device": "all",
-      "pages": "main",
-      "slides": [
-        {
-          "img": "https://ephebia.com/web/upload/NNEditor/20261231/8a94c2e3c0961a5e9b6d57b5f9343840.png",
-          "link": "",
-          "newWindow": false
-        },
-        {
-          "img": "https://ephebia.com/web/upload/NNEditor/20261231/fde31d4a7cdf77e4eec255f0d54ac0e6.jpg",
-          "link": "",
-          "newWindow": false
-        }
-      ]
-    }
-  ]
+  "popup": []
 }
