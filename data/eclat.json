@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T14:27:06+09:00",
+  "publishedAt": "2026-12-31T14:28:20+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -410,6 +410,31 @@
           "img": "https://ephebia.com/web/upload/NNEditor/20261231/9e73682abeff2c0362a1b9e768949bcd.png",
           "link": "https://eclatduteint.cafe24.com/product/list.html?cate_no=79",
           "newWindow": true
+        }
+      ]
+    },
+    {
+      "id": "b261231142803549",
+      "title": "사업자몰_리뷰,추천인 이벤트",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/f04de39d111b747d87ff654368d09ed9.jpg",
+      "mo": "",
+      "link": "",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all",
+      "pages": "main",
+      "slides": [
+        {
+          "img": "https://ephebia.com/web/upload/NNEditor/20261231/f04de39d111b747d87ff654368d09ed9.jpg",
+          "link": "",
+          "newWindow": false
+        },
+        {
+          "img": "https://ephebia.com/web/upload/NNEditor/20261231/d08751a45b0acaff6cd3d85cb500eb4d.jpg",
+          "link": "",
+          "newWindow": false
         }
       ]
     }
