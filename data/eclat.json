@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T12:07:20+09:00",
+  "publishedAt": "2026-12-31T12:10:04+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -238,6 +238,18 @@
       "newWindow": false,
       "start": "",
       "end": "",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b261231120821826",
+      "title": "270101_Biobotté January Rolling Banner pc_1",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/0dfb9fb12dace36a85203162b4ce588d.png",
+      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/f5860a58b6c99490903df3fc10bc44ca.png",
+      "link": "https://ephebia.com/product/detail.html?product_no=520",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
       "text": "",
       "device": "all"
     }
