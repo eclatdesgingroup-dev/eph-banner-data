@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T13:24:28+09:00",
+  "publishedAt": "2026-12-31T13:27:47+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -50,6 +50,30 @@
       "device": "all"
     },
     {
+      "id": "b261231130942396",
+      "title": "270101_Eclat du teint January Rolling Banner pc_2",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/bc4e76439b98e2a03692a361b60a42c5.png",
+      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/73c91ef33ed356b208b9f737be62b0e3.png",
+      "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b261231131745121",
+      "title": "270101_Eclat du teint January Rolling Banner pc_3",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/53d409baa088f022d66c27b04af1dc62.png",
+      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/6199a9b3b2df64042126b26123187450.png",
+      "link": "https://ephebia.com/product/detail.html?product_no=690",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
       "id": "b2611301639046771",
       "title": "261030_Eclat du teint_November Promotion_Rolling Banner_Firming Set",
       "pc": "https://ephebia.com/web/upload/category/editor/2026/261030_Eclat%20du%20teint_November%20Promotion_Rolling%20Banner_Firming%20Set.jpg",
@@ -62,6 +86,30 @@
       "device": "all"
     },
     {
+      "id": "b261231131904385",
+      "title": "270101_Eclat du teint January Rolling Banner pc_5",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/618780c1d44e417f7d5a30d201827d96.png",
+      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/7edc8f94e74d07a3c60e5fc58ae2024e.png",
+      "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b261231132034430",
+      "title": "270101_Eclat du teint January Rolling Banner pc_6",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/624b717a6c39287e06348c305dc98032.png",
+      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/895a037da09a84a55db2f13182698ef9.png",
+      "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
       "id": "b2611301639042363",
       "title": "261030_Eclat du teint_November Promotion_Rolling Banner_Ocean Waterful Cream",
       "pc": "https://ephebia.com/web/upload/category/editor/2026/261030_Eclat%20du%20teint_November%20Promotion_Rolling%20Banner_Ocean%20Waterful%20Cream.jpg",
@@ -70,6 +118,18 @@
       "newWindow": false,
       "start": "",
       "end": "2026-12-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b261231132216176",
+      "title": "270101_Eclat du teint January Rolling Banner pc_7",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/a4db3cf1865eb34b684ebf9093b2bc52.png",
+      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/db853c9bdc5fcc2b2ba6dd45f489e696.png",
+      "link": "https://ephebia.com/product/detail.html?product_no=377",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
       "text": "",
       "device": "all"
     },
@@ -194,66 +254,6 @@
       "device": "all"
     },
     {
-      "id": "b26113016390448214",
-      "title": "260930_7 Types of Ampoules_Rolling Banner",
-      "pc": "https://ephebia.com/web/upload/category/editor/2026/260930_7%20Types%20of%20Ampoules_Rolling%20Banner.jpg",
-      "mo": "",
-      "link": "https://ephebia.com/product/list.html?cate_no=62",
-      "newWindow": false,
-      "start": "",
-      "end": "2026-12-31T23:59:00+09:00",
-      "text": "",
-      "device": "all"
-    },
-    {
-      "id": "b26113016390475916",
-      "title": "260930_Hydrolock Sun Lotion_Rolling Banner",
-      "pc": "https://ephebia.com/web/upload/category/editor/2026/260930_Hydrolock%20Sun%20Lotion_Rolling%20Banner.jpg",
-      "mo": "",
-      "link": "https://ephebia.com/product/list.html?cate_no=62",
-      "newWindow": false,
-      "start": "",
-      "end": "2026-12-31T23:59:00+09:00",
-      "text": "",
-      "device": "all"
-    },
-    {
-      "id": "b26113016390481517",
-      "title": "261030_Biobotte_November Promotion_Rolling Banner_Milky Essence",
-      "pc": "https://ephebia.com/web/upload/category/editor/2026/261030_Biobotte_November%20Promotion_Rolling%20Banner_Milky%20Essence.jpg",
-      "mo": "",
-      "link": "https://ephebia.com/product/list.html?cate_no=62",
-      "newWindow": false,
-      "start": "",
-      "end": "",
-      "text": "",
-      "device": "all"
-    },
-    {
-      "id": "b26113016390499918",
-      "title": "261030_Biobotte_November Promotion_Rolling Banner_Moisture Cream",
-      "pc": "https://ephebia.com/web/upload/category/editor/2026/261030_Biobotte_November%20Promotion_Rolling%20Banner_Moisture%20Cream.jpg",
-      "mo": "",
-      "link": "https://ephebia.com/product/list.html?cate_no=62",
-      "newWindow": false,
-      "start": "",
-      "end": "2026-12-31T23:59:00+09:00",
-      "text": "",
-      "device": "all"
-    },
-    {
-      "id": "b26113016390437319",
-      "title": "251230_biobotte_open",
-      "pc": "https://ephebia.com/web/upload/category/editor/2026/251230_biobotte_open.jpg",
-      "mo": "",
-      "link": "https://biobottepro.com/",
-      "newWindow": false,
-      "start": "",
-      "end": "",
-      "text": "",
-      "device": "all"
-    },
-    {
       "id": "b261231120821826",
       "title": "270101_Biobotté January Rolling Banner pc_1",
       "pc": "https://ephebia.com/web/upload/NNEditor/20261231/0dfb9fb12dace36a85203162b4ce588d.png",
@@ -262,6 +262,18 @@
       "newWindow": false,
       "start": "2027-01-01T00:00:00+09:00",
       "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b26113016390448214",
+      "title": "260930_7 Types of Ampoules_Rolling Banner",
+      "pc": "https://ephebia.com/web/upload/category/editor/2026/260930_7%20Types%20of%20Ampoules_Rolling%20Banner.jpg",
+      "mo": "",
+      "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "newWindow": false,
+      "start": "",
+      "end": "2026-12-31T23:59:00+09:00",
       "text": "",
       "device": "all"
     },
@@ -278,6 +290,30 @@
       "device": "all"
     },
     {
+      "id": "b26113016390481517",
+      "title": "261030_Biobotte_November Promotion_Rolling Banner_Milky Essence",
+      "pc": "https://ephebia.com/web/upload/category/editor/2026/261030_Biobotte_November%20Promotion_Rolling%20Banner_Milky%20Essence.jpg",
+      "mo": "",
+      "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "newWindow": false,
+      "start": "",
+      "end": "",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b26113016390475916",
+      "title": "260930_Hydrolock Sun Lotion_Rolling Banner",
+      "pc": "https://ephebia.com/web/upload/category/editor/2026/260930_Hydrolock%20Sun%20Lotion_Rolling%20Banner.jpg",
+      "mo": "",
+      "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "newWindow": false,
+      "start": "",
+      "end": "2026-12-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
       "id": "b261231130228902",
       "title": "270101_Biobotté January Rolling Banner pc_4",
       "pc": "https://ephebia.com/web/upload/NNEditor/20261231/2bbd38d7e7ca2e50d8e235925bfef714.png",
@@ -286,6 +322,18 @@
       "newWindow": false,
       "start": "2027-01-01T00:00:00+09:00",
       "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b26113016390499918",
+      "title": "261030_Biobotte_November Promotion_Rolling Banner_Moisture Cream",
+      "pc": "https://ephebia.com/web/upload/category/editor/2026/261030_Biobotte_November%20Promotion_Rolling%20Banner_Moisture%20Cream.jpg",
+      "mo": "",
+      "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "newWindow": false,
+      "start": "",
+      "end": "2026-12-31T23:59:00+09:00",
       "text": "",
       "device": "all"
     },
@@ -302,62 +350,14 @@
       "device": "all"
     },
     {
-      "id": "b261231130942396",
-      "title": "270101_Eclat du teint January Rolling Banner pc_2",
-      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/bc4e76439b98e2a03692a361b60a42c5.png",
-      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/73c91ef33ed356b208b9f737be62b0e3.png",
-      "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "id": "b26113016390437319",
+      "title": "251230_biobotte_open",
+      "pc": "https://ephebia.com/web/upload/category/editor/2026/251230_biobotte_open.jpg",
+      "mo": "",
+      "link": "https://biobottepro.com/",
       "newWindow": false,
-      "start": "2027-01-01T00:00:00+09:00",
-      "end": "2027-01-31T23:59:00+09:00",
-      "text": "",
-      "device": "all"
-    },
-    {
-      "id": "b261231131745121",
-      "title": "270101_Eclat du teint January Rolling Banner pc_3",
-      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/53d409baa088f022d66c27b04af1dc62.png",
-      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/6199a9b3b2df64042126b26123187450.png",
-      "link": "https://ephebia.com/product/detail.html?product_no=690",
-      "newWindow": false,
-      "start": "2027-01-01T00:00:00+09:00",
-      "end": "2027-01-31T23:59:00+09:00",
-      "text": "",
-      "device": "all"
-    },
-    {
-      "id": "b261231131904385",
-      "title": "270101_Eclat du teint January Rolling Banner pc_5",
-      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/618780c1d44e417f7d5a30d201827d96.png",
-      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/7edc8f94e74d07a3c60e5fc58ae2024e.png",
-      "link": "https://ephebia.com/product/list.html?cate_no=62",
-      "newWindow": false,
-      "start": "2027-01-01T00:00:00+09:00",
-      "end": "2027-01-31T23:59:00+09:00",
-      "text": "",
-      "device": "all"
-    },
-    {
-      "id": "b261231132034430",
-      "title": "270101_Eclat du teint January Rolling Banner pc_6",
-      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/624b717a6c39287e06348c305dc98032.png",
-      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/895a037da09a84a55db2f13182698ef9.png",
-      "link": "https://ephebia.com/product/list.html?cate_no=62",
-      "newWindow": false,
-      "start": "2027-01-01T00:00:00+09:00",
-      "end": "2027-01-31T23:59:00+09:00",
-      "text": "",
-      "device": "all"
-    },
-    {
-      "id": "b261231132216176",
-      "title": "270101_Eclat du teint January Rolling Banner pc_7",
-      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/a4db3cf1865eb34b684ebf9093b2bc52.png",
-      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/db853c9bdc5fcc2b2ba6dd45f489e696.png",
-      "link": "https://ephebia.com/product/detail.html?product_no=377",
-      "newWindow": false,
-      "start": "2027-01-01T00:00:00+09:00",
-      "end": "2027-01-31T23:59:00+09:00",
+      "start": "",
+      "end": "",
       "text": "",
       "device": "all"
     }
