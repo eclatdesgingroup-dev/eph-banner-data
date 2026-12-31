@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T14:25:17+09:00",
+  "publishedAt": "2026-12-31T14:27:06+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -390,6 +390,26 @@
           "img": "https://ephebia.com/web/upload/NNEditor/20261231/bedef163a82318cdeacd344ddbc2d4d2.png",
           "link": "https://ephebia.com/product/detail.html?product_no=690",
           "newWindow": false
+        }
+      ]
+    },
+    {
+      "id": "b261231142647217",
+      "title": "바이오보떼_27년 1월 팝업배너",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/9e73682abeff2c0362a1b9e768949bcd.png",
+      "mo": "",
+      "link": "https://eclatduteint.cafe24.com/product/list.html?cate_no=79",
+      "newWindow": true,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all",
+      "pages": "main",
+      "slides": [
+        {
+          "img": "https://ephebia.com/web/upload/NNEditor/20261231/9e73682abeff2c0362a1b9e768949bcd.png",
+          "link": "https://eclatduteint.cafe24.com/product/list.html?cate_no=79",
+          "newWindow": true
         }
       ]
     }
