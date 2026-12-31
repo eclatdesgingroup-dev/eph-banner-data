@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T13:20:47+09:00",
+  "publishedAt": "2026-12-31T13:22:35+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -343,6 +343,18 @@
       "pc": "https://ephebia.com/web/upload/NNEditor/20261231/624b717a6c39287e06348c305dc98032.png",
       "mo": "https://ephebia.com/web/upload/NNEditor/20261231/895a037da09a84a55db2f13182698ef9.png",
       "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b261231132216176",
+      "title": "270101_Eclat du teint January Rolling Banner pc_7",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/a4db3cf1865eb34b684ebf9093b2bc52.png",
+      "mo": "https://ephebia.com/web/upload/NNEditor/20261231/db853c9bdc5fcc2b2ba6dd45f489e696.png",
+      "link": "https://ephebia.com/product/detail.html?product_no=377",
       "newWindow": false,
       "start": "2027-01-01T00:00:00+09:00",
       "end": "2027-01-31T23:59:00+09:00",
