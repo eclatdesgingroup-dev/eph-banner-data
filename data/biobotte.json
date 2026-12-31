@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T15:56:25+09:00",
+  "publishedAt": "2026-12-31T15:57:35+09:00",
   "mall": "biobotte",
   "version": 2,
   "ratio": {
@@ -168,6 +168,18 @@
       "end": "",
       "text": "<div center white><t s7 white bold>BIOBOTTE 공식 판매처</t><t s2 bold>전문가가 선택한 바이오보떼</t><t s6>공식 지정 피부과에서만<br>정품과 올바른 케어를 제공합니다.</t></div>",
       "device": "mo"
+    },
+    {
+      "id": "b261231155712430",
+      "title": "270101_Biobotté January Rolling Banner pc_2",
+      "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261231/c8019695e6fcbbca4b6d1c219d31154b.png",
+      "mo": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261231/cf6e3ec10825110f00158fade93972eb.png",
+      "link": "https://biobottepro.com/product/detail.html?product_no=25",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
     }
   ],
   "popup": []
