@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T16:01:10+09:00",
+  "publishedAt": "2026-12-31T16:02:17+09:00",
   "mall": "biobotte",
   "version": 2,
   "ratio": {
@@ -211,6 +211,18 @@
       "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261231/5d67ef0730c16dd187e86db4362149eb.png",
       "mo": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261231/2130f17ee1217384acd6a2d13c5175b7.png",
       "link": "https://biobottepro.com/product/detail.html?product_no=26",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all"
+    },
+    {
+      "id": "b261231160153466",
+      "title": "270101_Biobotté January Rolling Banner pc_5",
+      "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261231/b360d37c38d2ab14d77a2602636bed97.png",
+      "mo": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261231/9e0c3c232e78a5ff5c7c44bad4f0d68c.png",
+      "link": "https://biobottepro.com/product/list.html?cate_no=46",
       "newWindow": false,
       "start": "2027-01-01T00:00:00+09:00",
       "end": "2027-01-31T23:59:00+09:00",
