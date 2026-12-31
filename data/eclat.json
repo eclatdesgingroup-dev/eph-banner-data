@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T14:15:24+09:00",
+  "publishedAt": "2026-12-31T14:25:17+09:00",
   "mall": "eclat",
   "version": 2,
   "ratio": {
@@ -362,5 +362,36 @@
       "device": "all"
     }
   ],
-  "popup": []
+  "popup": [
+    {
+      "id": "b261231142322757",
+      "title": "에끌라뒤땅 사업자몰_27년 1월 팝업배너",
+      "pc": "https://ephebia.com/web/upload/NNEditor/20261231/0f28472f1a734532a093adbcadf0656d.png",
+      "mo": "",
+      "link": "https://ephebia.com/product/list.html?cate_no=62",
+      "newWindow": false,
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "text": "",
+      "device": "all",
+      "pages": "main",
+      "slides": [
+        {
+          "img": "https://ephebia.com/web/upload/NNEditor/20261231/0f28472f1a734532a093adbcadf0656d.png",
+          "link": "https://ephebia.com/product/list.html?cate_no=62",
+          "newWindow": false
+        },
+        {
+          "img": "https://ephebia.com/web/upload/NNEditor/20261231/40ce770403aba147966855bf35265a25.png",
+          "link": "https://ephebia.com/product/list.html?cate_no=62",
+          "newWindow": false
+        },
+        {
+          "img": "https://ephebia.com/web/upload/NNEditor/20261231/bedef163a82318cdeacd344ddbc2d4d2.png",
+          "link": "https://ephebia.com/product/detail.html?product_no=690",
+          "newWindow": false
+        }
+      ]
+    }
+  ]
 }
