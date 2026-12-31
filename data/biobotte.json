@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-31T15:56:01+09:00",
+  "publishedAt": "2026-12-31T15:56:25+09:00",
   "mall": "biobotte",
   "version": 2,
   "ratio": {
@@ -14,15 +14,15 @@
   },
   "rolling": [
     {
-      "id": "b2612011040457370",
-      "title": "PC 배너 1",
-      "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261123/e38347d2e8366255a142d43b4085493d.jpg",
+      "id": "b2612011040457757",
+      "title": "BIOBOTTE 공식 판매처전문가가 선택한 바이오보떼공식 지정 피부과에서",
+      "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20251117/3d0f0ef2509b4744d85274b98b5de77d.jpg",
       "mo": "",
-      "link": "https://biobottepro.com/product/detail.html?product_no=134",
+      "link": "",
       "newWindow": false,
       "start": "",
-      "end": "2026-12-31T23:59:00+09:00",
-      "text": "",
+      "end": "",
+      "text": "<div right white><t s7 white bold>BIOBOTTE 공식 판매처</t><t s1 bold>전문가가 선택한 바이오보떼</t><t s6>공식 지정 피부과에서만<br>정품과 올바른 케어를 제공합니다.</t></div>",
       "device": "pc"
     },
     {
@@ -31,6 +31,18 @@
       "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261123/19ec0823a590a1662d73ca66c2890a1a.jpg",
       "mo": "",
       "link": "https://biobottepro.com/product/detail.html?product_no=25",
+      "newWindow": false,
+      "start": "",
+      "end": "2026-12-31T23:59:00+09:00",
+      "text": "",
+      "device": "pc"
+    },
+    {
+      "id": "b2612011040457370",
+      "title": "PC 배너 1",
+      "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20261123/e38347d2e8366255a142d43b4085493d.jpg",
+      "mo": "",
+      "link": "https://biobottepro.com/product/detail.html?product_no=134",
       "newWindow": false,
       "start": "",
       "end": "2026-12-31T23:59:00+09:00",
@@ -95,18 +107,6 @@
       "start": "",
       "end": "",
       "text": "<div right black><t s6 bold>브랜드 세팅의 완성</t><t s1 bold>바이오보떼 전제품 3세트 구성</t><t s6 gray>✔ 40% 특별 혜택<br>✔ 전용 웨건 증정 (80만원 상당의)<br>✔ 앰플 아크릴 디스플레이 증정</t><t btn black bold>더 알아보기</t></div>",
-      "device": "pc"
-    },
-    {
-      "id": "b2612011040457757",
-      "title": "BIOBOTTE 공식 판매처전문가가 선택한 바이오보떼공식 지정 피부과에서",
-      "pc": "https://ecimg.cafe24img.com/pg2356b50812794064/biobotte/web/upload/NNEditor/20251117/3d0f0ef2509b4744d85274b98b5de77d.jpg",
-      "mo": "",
-      "link": "",
-      "newWindow": false,
-      "start": "",
-      "end": "",
-      "text": "<div right white><t s7 white bold>BIOBOTTE 공식 판매처</t><t s1 bold>전문가가 선택한 바이오보떼</t><t s6>공식 지정 피부과에서만<br>정품과 올바른 케어를 제공합니다.</t></div>",
       "device": "pc"
     },
     {
